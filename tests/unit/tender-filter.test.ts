@@ -45,6 +45,26 @@ describe('filterAndDeduplicateTenders', () => {
     expect(result.map((t) => t.tenderId)).toEqual(['792483-2023', '1-2025']);
   });
 
+  it('matches CPV codes hierarchically by significant prefix, not raw startsWith', () => {
+    const base = fixtureTenders[0]!;
+    const mk = (id: string, cpvCodes: string[]): NormalizedTender => ({ ...base, tenderId: id, cpvCodes });
+    const tenders = [
+      mk('a', ['72110000']),
+      mk('b', ['72200000', '48000000']),
+      mk('c', ['72210000']),
+      mk('d', ['48311000']),
+    ];
+
+    const ids = (cpv: string): string[] =>
+      filterAndDeduplicateTenders(tenders, baseCriteria({ cpvCodes: [cpv] })).map((t) => t.tenderId);
+
+    expect(ids('72000000')).toEqual(['a', 'b', 'c']);
+    expect(ids('72')).toEqual(['a', 'b', 'c']);
+    expect(ids('72200000')).toEqual(['b', 'c']);
+    expect(ids('72210000')).toEqual(['c']);
+    expect(ids('48000000')).toEqual(['b', 'd']);
+  });
+
   it('filters by minBudget and maxBudget and excludes null estimatedValue when budget is set', () => {
     const result = filterAndDeduplicateTenders(
       fixtureTenders,

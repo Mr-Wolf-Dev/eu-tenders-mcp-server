@@ -1,0 +1,17 @@
+{
+  "notices": [
+    {
+      "notice-identifier": "65ba03b7-1eff-4ec5-9450-a7fc1383cd6b",
+      "notice-type": "cn-standard",
+      "publication-number": "432213-2026",
+      "buyer-identifier": ["13002293200011"]
+    },
+    {
+      "notice-identifier": "213b652a-8a53-49c7-b737-23b03ab7de7c",
+      "notice-type": "cn-standard",
+      "publication-number": "633580-2026",
+      "buyer-identifier": ["2021003153"]
+    }
+  ],
+  "totalNoticeCount": 2
+}

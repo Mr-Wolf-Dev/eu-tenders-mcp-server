@@ -1,66 +1,115 @@
 {
   "title": "EU Public Tenders & Grants Monitor Input",
+  "description": "Search TED Europa public procurement notices by buyer country, CPV code, budget, publication window and submission deadline. Choose calls for tenders (one item per tender) or contract award notices (one item per notice, with winners and lots).",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
+    "noticeKind": {
+      "title": "Notice kind",
+      "type": "string",
+      "description": "\"competition\" (default) returns open calls for tenders with estimated value and submission deadline. \"award\" returns contract award notices (eForms, published since March 2024): winners with national company ID, number of offers received, per-lot values and framework maximums, and the link to the original contract notice.",
+      "editor": "select",
+      "enum": [
+        "competition",
+        "award"
+      ],
+      "enumTitles": [
+        "Calls for tenders (competition)",
+        "Contract awards (who won)"
+      ],
+      "default": "competition",
+      "sectionCaption": "Notice kind"
+    },
     "countries": {
       "title": "Countries (ISO 3166-1 alpha-2 or alpha-3)",
       "type": "array",
-      "description": "Filter tenders by country codes (e.g. IT, DE, FR).",
+      "description": "Filter tenders by buyer country codes (e.g. IT, DE, FR). Supported: the 27 EU member states plus CH, GB, IS, NO. Leave empty for all countries.",
       "editor": "stringList",
-      "prefill": ["IT", "DE", "FR"],
-      "default": []
+      "prefill": [
+        "IT",
+        "DE",
+        "FR"
+      ],
+      "default": [
+        "IT",
+        "DE",
+        "FR"
+      ],
+      "sectionCaption": "Where and what"
     },
     "cpvCodes": {
       "title": "CPV Codes",
       "type": "array",
-      "description": "Filter tenders by Common Procurement Vocabulary (CPV) codes (e.g. 72000000).",
+      "description": "Filter tenders by Common Procurement Vocabulary (CPV) codes. Accepts 2-8 digits; short prefixes are padded with zeros to the 8-digit form (\"72\" becomes 72000000, \"722\" becomes 72200000) and match the whole CPV subtree (division/group/class/category), e.g. 72000000 includes 72200000 and 72212730.",
       "editor": "stringList",
       "default": []
     },
     "minBudget": {
       "title": "Minimum Estimated Budget (EUR)",
       "type": "integer",
-      "description": "Minimum estimated contract value in EUR.",
-      "minimum": 0
+      "description": "Minimum contract value in EUR: estimated value for competition notices, awarded value (notice total or winning tender) for award notices.",
+      "minimum": 0,
+      "sectionCaption": "Budget"
     },
     "maxBudget": {
       "title": "Maximum Estimated Budget (EUR)",
       "type": "integer",
-      "description": "Maximum estimated contract value in EUR.",
+      "description": "Maximum contract value in EUR: estimated value for competition notices, awarded value (notice total or winning tender) for award notices.",
       "minimum": 0
     },
     "publishedFrom": {
       "title": "Published From (ISO 8601)",
       "type": "string",
-      "description": "Only include tenders published on or after this ISO date (YYYY-MM-DD).",
-      "editor": "textfield"
+      "description": "Only include notices published on or after this ISO date (YYYY-MM-DD). For award notices use 2024-03-01 or later: older notices are legacy (pre-eForms) and carry no structured winner data.",
+      "editor": "datepicker",
+      "sectionCaption": "Dates",
+      "dateType": "absolute"
     },
     "publishedTo": {
       "title": "Published To (ISO 8601)",
       "type": "string",
       "description": "Only include tenders published on or before this ISO date (YYYY-MM-DD).",
-      "editor": "textfield"
+      "editor": "datepicker",
+      "dateType": "absolute"
     },
     "minDeadline": {
       "title": "Minimum Submission Deadline (ISO 8601)",
       "type": "string",
-      "description": "Only include tenders with submission deadline on or after this ISO date (YYYY-MM-DD).",
-      "editor": "textfield"
+      "description": "Only include tenders with submission deadline on or after this ISO date (YYYY-MM-DD). Ignored for award notices.",
+      "editor": "datepicker",
+      "dateType": "absolute"
     },
     "maxDeadline": {
       "title": "Maximum Submission Deadline (ISO 8601)",
       "type": "string",
-      "description": "Only include tenders with submission deadline on or before this ISO date (YYYY-MM-DD).",
-      "editor": "textfield"
+      "description": "Only include tenders with submission deadline on or before this ISO date (YYYY-MM-DD). Ignored for award notices.",
+      "editor": "datepicker",
+      "dateType": "absolute"
     },
     "maxItems": {
       "title": "Maximum Items",
       "type": "integer",
-      "description": "Maximum number of normalized tenders to return.",
+      "description": "Maximum number of notices to return (1–1000).",
       "minimum": 1,
+      "maximum": 1000,
       "prefill": 20,
-      "default": 50
+      "default": 50,
+      "sectionCaption": "Limits"
+    },
+    "lotDetail": {
+      "title": "Per-lot winners and values (award notices)",
+      "type": "boolean",
+      "description": "For multi-lot award notices, download the notice XML to map each winner and amount to its lot. Single-lot notices never need it. Turn off for faster runs: multi-lot notices then keep the notice-level winners list only.",
+      "editor": "checkbox",
+      "default": true,
+      "sectionCaption": "Award options"
+    },
+    "resolveContractNotice": {
+      "title": "Link to the original contract notice (award notices)",
+      "type": "boolean",
+      "description": "Find the call for tenders each award belongs to (procedure ID, then previous-notice reference, then buyer internal reference with the same buyer ID). The method used is recorded in contractNoticeMethod.",
+      "editor": "checkbox",
+      "default": true
     }
   }
 }

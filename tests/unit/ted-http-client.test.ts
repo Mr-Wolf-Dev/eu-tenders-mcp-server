@@ -37,10 +37,24 @@ describe('TedHttpClient', () => {
     });
 
     expect(capturedQuery).toContain('buyer-country IN (ITA)');
+    expect(capturedQuery).toContain('classification-cpv IN (42600000)');
     expect(capturedQuery).toContain('estimated-value-glo >= 100000');
     expect(capturedQuery.endsWith('SORT BY publication-date DESC')).toBe(true);
     expect(capturedScope).toBe('ACTIVE');
     expect(tenders.map((t) => t.tenderId)).toEqual(['792483-2023', '48025-2024']);
+  });
+
+  it('pads short CPV prefixes to 8 digits in the TED query', async () => {
+    let capturedQuery = '';
+    server.use(
+      http.post(TED_SEARCH_URL, async ({ request }) => {
+        capturedQuery = ((await request.json()) as { query: string }).query;
+        return HttpResponse.json({ notices: [], totalNoticeCount: 0 });
+      }),
+    );
+    const client = new TedHttpClient({ retryDelayMs: 0 });
+    await client.searchTenders({ countries: [], cpvCodes: ['72', '45', '722'], maxItems: 5 });
+    expect(capturedQuery).toContain('classification-cpv IN (72000000 45000000 72200000)');
   });
 
   it('adds publication/deadline period clauses and uses ALL scope when publishedFrom/publishedTo is set', async () => {

@@ -1,0 +1,1447 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><ContractAwardNotice xmlns="urn:oasis:names:specification:ubl:schema:xsd:ContractAwardNotice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:efac="http://data.europa.eu/p27/eforms-ubl-extension-aggregate-components/1" xmlns:efbc="http://data.europa.eu/p27/eforms-ubl-extension-basic-components/1" xmlns:efext="http://data.europa.eu/p27/eforms-ubl-extensions/1" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2">
+	<ext:UBLExtensions>
+		<ext:UBLExtension>
+			<ext:ExtensionContent>
+				<efext:EformsExtension>
+
+					
+
+					<efac:NoticeResult>
+
+						
+						<efbc:OverallApproximateFrameworkContractsAmount currencyID="EUR">65226531.25</efbc:OverallApproximateFrameworkContractsAmount><efbc:OverallMaximumFrameworkContractsAmount currencyID="EUR">65226531.25</efbc:OverallMaximumFrameworkContractsAmount>
+
+						<efac:LotResult>
+	<!-- OPT-322 - LotResult Technical Identifier - RES-NNNN -->
+	<cbc:ID schemeName="result">RES-0001</cbc:ID>
+	<!-- BT-142 - Winner Chosen - Stato di selezione dei vincitori - Stato Lotto -->
+	<cbc:TenderResultCode listName="winner-selection-status">selec-w</cbc:TenderResultCode>
+
+	
+	
+								<efac:LotTender>
+									<!-- OPT-320 -->
+									<cbc:ID>TEN-0002</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- OPT-320 -->
+									<cbc:ID>TEN-0001</cbc:ID>
+								</efac:LotTender>
+	
+							<efac:FrameworkAgreementValues>
+								<!-- BT-709 -->
+								<cbc:MaximumValueAmount currencyID="EUR">25355743.75</cbc:MaximumValueAmount>
+							<!-- BT-660 -->
+							<efbc:ReestimatedValueAmount currencyID="EUR">25355743.75</efbc:ReestimatedValueAmount>							
+						</efac:FrameworkAgreementValues>
+
+	<!-- ReceivedSubmissionsStatistics - 1...n -->
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (tenders - Numero totale di offerte ricevute) -->
+		<efbc:StatisticsCode listName="received-submission-type">tenders</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (riusa il totale offerte ricevute gia calcolato dalla stored - stesso valore di t-esubm) -->
+		<efbc:StatisticsNumeric>3</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-esubm - Offerte presentate per via elettronica) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-esubm</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>3</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-sme - Offerte presentate per pmi) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-sme</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>1</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-verif-inad - Offerte verificate e inammissibili) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-verif-inad</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-verif-inad-low- Offerte anomale) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-verif-inad-low</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-oth-eea - OE altro paese SEE diverso da quello del buyer.) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-oth-eea</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero OE partecipanti)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-no-eea - OE registrati fuori dallo Spazio Economico Europeo (SEE/EEA)) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-no-eea</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero OE partecipanti)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	
+							<efac:SettledContract>
+								<!-- OPT-315 - Contract Identifier Reference Del tipo CON-XXXX -->
+								<cbc:ID>CON-0001</cbc:ID>
+							</efac:SettledContract>
+
+	<efac:TenderLot>
+		<!-- BT-13713 - Result Lot Identifier - L'identificatore del lotto di risultato -->
+		<cbc:ID schemeName="Lot">LOT-0001</cbc:ID>
+	</efac:TenderLot>
+
+</efac:LotResult>
+<efac:LotResult>
+	<!-- OPT-322 - LotResult Technical Identifier - RES-NNNN -->
+	<cbc:ID schemeName="result">RES-0002</cbc:ID>
+	<!-- BT-142 - Winner Chosen - Stato di selezione dei vincitori - Stato Lotto -->
+	<cbc:TenderResultCode listName="winner-selection-status">selec-w</cbc:TenderResultCode>
+
+	
+	
+								<efac:LotTender>
+									<!-- OPT-320 -->
+									<cbc:ID>TEN-0003</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- OPT-320 -->
+									<cbc:ID>TEN-0005</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- OPT-320 -->
+									<cbc:ID>TEN-0004</cbc:ID>
+								</efac:LotTender>
+	
+							<efac:FrameworkAgreementValues>
+								<!-- BT-709 -->
+								<cbc:MaximumValueAmount currencyID="EUR">16421875.00</cbc:MaximumValueAmount>
+							<!-- BT-660 -->
+							<efbc:ReestimatedValueAmount currencyID="EUR">16421875.00</efbc:ReestimatedValueAmount>							
+						</efac:FrameworkAgreementValues>
+
+	<!-- ReceivedSubmissionsStatistics - 1...n -->
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (tenders - Numero totale di offerte ricevute) -->
+		<efbc:StatisticsCode listName="received-submission-type">tenders</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (riusa il totale offerte ricevute gia calcolato dalla stored - stesso valore di t-esubm) -->
+		<efbc:StatisticsNumeric>4</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-esubm - Offerte presentate per via elettronica) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-esubm</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>4</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-sme - Offerte presentate per pmi) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-sme</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>1</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-verif-inad - Offerte verificate e inammissibili) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-verif-inad</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-verif-inad-low- Offerte anomale) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-verif-inad-low</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-oth-eea - OE altro paese SEE diverso da quello del buyer.) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-oth-eea</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero OE partecipanti)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-no-eea - OE registrati fuori dallo Spazio Economico Europeo (SEE/EEA)) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-no-eea</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero OE partecipanti)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	
+							<efac:SettledContract>
+								<!-- OPT-315 - Contract Identifier Reference Del tipo CON-XXXX -->
+								<cbc:ID>CON-0002</cbc:ID>
+							</efac:SettledContract>
+
+	<efac:TenderLot>
+		<!-- BT-13713 - Result Lot Identifier - L'identificatore del lotto di risultato -->
+		<cbc:ID schemeName="Lot">LOT-0002</cbc:ID>
+	</efac:TenderLot>
+
+</efac:LotResult>
+<efac:LotResult>
+	<!-- OPT-322 - LotResult Technical Identifier - RES-NNNN -->
+	<cbc:ID schemeName="result">RES-0003</cbc:ID>
+	<!-- BT-142 - Winner Chosen - Stato di selezione dei vincitori - Stato Lotto -->
+	<cbc:TenderResultCode listName="winner-selection-status">selec-w</cbc:TenderResultCode>
+
+	
+	
+								<efac:LotTender>
+									<!-- OPT-320 -->
+									<cbc:ID>TEN-0006</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- OPT-320 -->
+									<cbc:ID>TEN-0007</cbc:ID>
+								</efac:LotTender>
+	
+							<efac:FrameworkAgreementValues>
+								<!-- BT-709 -->
+								<cbc:MaximumValueAmount currencyID="EUR">13833612.50</cbc:MaximumValueAmount>
+							<!-- BT-660 -->
+							<efbc:ReestimatedValueAmount currencyID="EUR">13833612.50</efbc:ReestimatedValueAmount>							
+						</efac:FrameworkAgreementValues>
+
+	<!-- ReceivedSubmissionsStatistics - 1...n -->
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (tenders - Numero totale di offerte ricevute) -->
+		<efbc:StatisticsCode listName="received-submission-type">tenders</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (riusa il totale offerte ricevute gia calcolato dalla stored - stesso valore di t-esubm) -->
+		<efbc:StatisticsNumeric>3</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-esubm - Offerte presentate per via elettronica) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-esubm</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>3</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-sme - Offerte presentate per pmi) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-sme</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>1</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-verif-inad - Offerte verificate e inammissibili) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-verif-inad</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-verif-inad-low- Offerte anomale) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-verif-inad-low</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-oth-eea - OE altro paese SEE diverso da quello del buyer.) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-oth-eea</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero OE partecipanti)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-no-eea - OE registrati fuori dallo Spazio Economico Europeo (SEE/EEA)) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-no-eea</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero OE partecipanti)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	
+							<efac:SettledContract>
+								<!-- OPT-315 - Contract Identifier Reference Del tipo CON-XXXX -->
+								<cbc:ID>CON-0003</cbc:ID>
+							</efac:SettledContract>
+
+	<efac:TenderLot>
+		<!-- BT-13713 - Result Lot Identifier - L'identificatore del lotto di risultato -->
+		<cbc:ID schemeName="Lot">LOT-0003</cbc:ID>
+	</efac:TenderLot>
+
+</efac:LotResult>
+<efac:LotResult>
+	<!-- OPT-322 - LotResult Technical Identifier - RES-NNNN -->
+	<cbc:ID schemeName="result">RES-0004</cbc:ID>
+	<!-- BT-142 - Winner Chosen - Stato di selezione dei vincitori - Stato Lotto -->
+	<cbc:TenderResultCode listName="winner-selection-status">selec-w</cbc:TenderResultCode>
+
+	
+	
+								<efac:LotTender>
+									<!-- OPT-320 -->
+									<cbc:ID>TEN-0008</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- OPT-320 -->
+									<cbc:ID>TEN-0009</cbc:ID>
+								</efac:LotTender>
+	
+							<efac:FrameworkAgreementValues>
+								<!-- BT-709 -->
+								<cbc:MaximumValueAmount currencyID="EUR">9615300.00</cbc:MaximumValueAmount>
+							<!-- BT-660 -->
+							<efbc:ReestimatedValueAmount currencyID="EUR">9615300.00</efbc:ReestimatedValueAmount>							
+						</efac:FrameworkAgreementValues>
+
+	<!-- ReceivedSubmissionsStatistics - 1...n -->
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (tenders - Numero totale di offerte ricevute) -->
+		<efbc:StatisticsCode listName="received-submission-type">tenders</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (riusa il totale offerte ricevute gia calcolato dalla stored - stesso valore di t-esubm) -->
+		<efbc:StatisticsNumeric>3</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-esubm - Offerte presentate per via elettronica) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-esubm</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>3</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-sme - Offerte presentate per pmi) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-sme</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>1</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-verif-inad - Offerte verificate e inammissibili) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-verif-inad</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-verif-inad-low- Offerte anomale) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-verif-inad-low</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero offerte ricevute lotto)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-oth-eea - OE altro paese SEE diverso da quello del buyer.) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-oth-eea</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero OE partecipanti)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	<efac:ReceivedSubmissionsStatistics>
+		<!-- BT-760-LotResult - StatisticsCode (t-no-eea - OE registrati fuori dallo Spazio Economico Europeo (SEE/EEA)) -->
+		<efbc:StatisticsCode listName="received-submission-type">t-no-eea</efbc:StatisticsCode>
+		<!-- BT-759-LotResult - StatisticsNumeric (Numero OE partecipanti)-->
+		<efbc:StatisticsNumeric>0</efbc:StatisticsNumeric>
+	</efac:ReceivedSubmissionsStatistics>
+
+	
+							<efac:SettledContract>
+								<!-- OPT-315 - Contract Identifier Reference Del tipo CON-XXXX -->
+								<cbc:ID>CON-0004</cbc:ID>
+							</efac:SettledContract>
+
+	<efac:TenderLot>
+		<!-- BT-13713 - Result Lot Identifier - L'identificatore del lotto di risultato -->
+		<cbc:ID schemeName="Lot">LOT-0004</cbc:ID>
+	</efac:TenderLot>
+
+</efac:LotResult>
+
+
+						<efac:LotTender>
+	<cbc:ID schemeName="tender">TEN-0001</cbc:ID>
+	
+					<cbc:RankCode>1</cbc:RankCode>
+	
+					<efbc:TenderRankedIndicator>true</efbc:TenderRankedIndicator>
+	
+	
+						<cac:LegalMonetaryTotal>
+							<cbc:PayableAmount currencyID="EUR">7681485.00</cbc:PayableAmount>
+						</cac:LegalMonetaryTotal>
+	
+	<!-- BT-773 - Subappalto (BT-773-Tender) -->
+					<efac:SubcontractingTerm>
+						<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
+					</efac:SubcontractingTerm>
+	<efac:TenderingParty>
+		<cbc:ID schemeName="tendering-party">TPA-0001</cbc:ID>
+	</efac:TenderingParty>
+	<efac:TenderLot>
+		<cbc:ID>LOT-0001</cbc:ID>
+	</efac:TenderLot>
+	<efac:TenderReference>
+		<cbc:ID>PI050824-25 - Lotto n.1</cbc:ID>
+	</efac:TenderReference>
+</efac:LotTender><efac:LotTender>
+	<cbc:ID schemeName="tender">TEN-0002</cbc:ID>
+	
+					<cbc:RankCode>1</cbc:RankCode>
+	
+					<efbc:TenderRankedIndicator>true</efbc:TenderRankedIndicator>
+	
+	
+						<cac:LegalMonetaryTotal>
+							<cbc:PayableAmount currencyID="EUR">10753136.27</cbc:PayableAmount>
+						</cac:LegalMonetaryTotal>
+	
+	<!-- BT-773 - Subappalto (BT-773-Tender) -->
+					<efac:SubcontractingTerm>
+						<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
+					</efac:SubcontractingTerm>
+	<efac:TenderingParty>
+		<cbc:ID schemeName="tendering-party">TPA-0002</cbc:ID>
+	</efac:TenderingParty>
+	<efac:TenderLot>
+		<cbc:ID>LOT-0001</cbc:ID>
+	</efac:TenderLot>
+	<efac:TenderReference>
+		<cbc:ID>PI050277-25 - Lotto n.1</cbc:ID>
+	</efac:TenderReference>
+</efac:LotTender><efac:LotTender>
+	<cbc:ID schemeName="tender">TEN-0003</cbc:ID>
+	
+					<cbc:RankCode>1</cbc:RankCode>
+	
+					<efbc:TenderRankedIndicator>true</efbc:TenderRankedIndicator>
+	
+	
+						<cac:LegalMonetaryTotal>
+							<cbc:PayableAmount currencyID="EUR">4185770.16</cbc:PayableAmount>
+						</cac:LegalMonetaryTotal>
+	
+	<!-- BT-773 - Subappalto (BT-773-Tender) -->
+					<efac:SubcontractingTerm>
+						<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
+					</efac:SubcontractingTerm>
+	<efac:TenderingParty>
+		<cbc:ID schemeName="tendering-party">TPA-0002</cbc:ID>
+	</efac:TenderingParty>
+	<efac:TenderLot>
+		<cbc:ID>LOT-0002</cbc:ID>
+	</efac:TenderLot>
+	<efac:TenderReference>
+		<cbc:ID>PI050277-25 - Lotto n.2</cbc:ID>
+	</efac:TenderReference>
+</efac:LotTender><efac:LotTender>
+	<cbc:ID schemeName="tender">TEN-0004</cbc:ID>
+	
+					<cbc:RankCode>1</cbc:RankCode>
+	
+					<efbc:TenderRankedIndicator>true</efbc:TenderRankedIndicator>
+	
+	
+						<cac:LegalMonetaryTotal>
+							<cbc:PayableAmount currencyID="EUR">4210162.00</cbc:PayableAmount>
+						</cac:LegalMonetaryTotal>
+	
+	<!-- BT-773 - Subappalto (BT-773-Tender) -->
+					<efac:SubcontractingTerm>
+						<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
+					</efac:SubcontractingTerm>
+	<efac:TenderingParty>
+		<cbc:ID schemeName="tendering-party">TPA-0003</cbc:ID>
+	</efac:TenderingParty>
+	<efac:TenderLot>
+		<cbc:ID>LOT-0002</cbc:ID>
+	</efac:TenderLot>
+	<efac:TenderReference>
+		<cbc:ID>PI051913-25 - Lotto n.2</cbc:ID>
+	</efac:TenderReference>
+</efac:LotTender><efac:LotTender>
+	<cbc:ID schemeName="tender">TEN-0005</cbc:ID>
+	
+					<cbc:RankCode>1</cbc:RankCode>
+	
+					<efbc:TenderRankedIndicator>true</efbc:TenderRankedIndicator>
+	
+	
+						<cac:LegalMonetaryTotal>
+							<cbc:PayableAmount currencyID="EUR">3692440.00</cbc:PayableAmount>
+						</cac:LegalMonetaryTotal>
+	
+	<!-- BT-773 - Subappalto (BT-773-Tender) -->
+					<efac:SubcontractingTerm>
+						<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
+					</efac:SubcontractingTerm>
+	<efac:TenderingParty>
+		<cbc:ID schemeName="tendering-party">TPA-0001</cbc:ID>
+	</efac:TenderingParty>
+	<efac:TenderLot>
+		<cbc:ID>LOT-0002</cbc:ID>
+	</efac:TenderLot>
+	<efac:TenderReference>
+		<cbc:ID>PI050824-25 - Lotto n.2</cbc:ID>
+	</efac:TenderReference>
+</efac:LotTender><efac:LotTender>
+	<cbc:ID schemeName="tender">TEN-0006</cbc:ID>
+	
+					<cbc:RankCode>1</cbc:RankCode>
+	
+					<efbc:TenderRankedIndicator>true</efbc:TenderRankedIndicator>
+	
+	
+						<cac:LegalMonetaryTotal>
+							<cbc:PayableAmount currencyID="EUR">5057520.00</cbc:PayableAmount>
+						</cac:LegalMonetaryTotal>
+	
+	<!-- BT-773 - Subappalto (BT-773-Tender) -->
+					<efac:SubcontractingTerm>
+						<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
+					</efac:SubcontractingTerm>
+	<efac:TenderingParty>
+		<cbc:ID schemeName="tendering-party">TPA-0001</cbc:ID>
+	</efac:TenderingParty>
+	<efac:TenderLot>
+		<cbc:ID>LOT-0003</cbc:ID>
+	</efac:TenderLot>
+	<efac:TenderReference>
+		<cbc:ID>PI050824-25 - Lotto n.3</cbc:ID>
+	</efac:TenderReference>
+</efac:LotTender><efac:LotTender>
+	<cbc:ID schemeName="tender">TEN-0007</cbc:ID>
+	
+					<cbc:RankCode>1</cbc:RankCode>
+	
+					<efbc:TenderRankedIndicator>true</efbc:TenderRankedIndicator>
+	
+	
+						<cac:LegalMonetaryTotal>
+							<cbc:PayableAmount currencyID="EUR">4622528.25</cbc:PayableAmount>
+						</cac:LegalMonetaryTotal>
+	
+	<!-- BT-773 - Subappalto (BT-773-Tender) -->
+					<efac:SubcontractingTerm>
+						<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
+					</efac:SubcontractingTerm>
+	<efac:TenderingParty>
+		<cbc:ID schemeName="tendering-party">TPA-0003</cbc:ID>
+	</efac:TenderingParty>
+	<efac:TenderLot>
+		<cbc:ID>LOT-0003</cbc:ID>
+	</efac:TenderLot>
+	<efac:TenderReference>
+		<cbc:ID>PI051913-25 - Lotto n.3</cbc:ID>
+	</efac:TenderReference>
+</efac:LotTender><efac:LotTender>
+	<cbc:ID schemeName="tender">TEN-0008</cbc:ID>
+	
+					<cbc:RankCode>1</cbc:RankCode>
+	
+					<efbc:TenderRankedIndicator>true</efbc:TenderRankedIndicator>
+	
+	
+						<cac:LegalMonetaryTotal>
+							<cbc:PayableAmount currencyID="EUR">4102315.68</cbc:PayableAmount>
+						</cac:LegalMonetaryTotal>
+	
+	<!-- BT-773 - Subappalto (BT-773-Tender) -->
+					<efac:SubcontractingTerm>
+						<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
+					</efac:SubcontractingTerm>
+	<efac:TenderingParty>
+		<cbc:ID schemeName="tendering-party">TPA-0002</cbc:ID>
+	</efac:TenderingParty>
+	<efac:TenderLot>
+		<cbc:ID>LOT-0004</cbc:ID>
+	</efac:TenderLot>
+	<efac:TenderReference>
+		<cbc:ID>PI050277-25 - Lotto n.4</cbc:ID>
+	</efac:TenderReference>
+</efac:LotTender><efac:LotTender>
+	<cbc:ID schemeName="tender">TEN-0009</cbc:ID>
+	
+					<cbc:RankCode>1</cbc:RankCode>
+	
+					<efbc:TenderRankedIndicator>true</efbc:TenderRankedIndicator>
+	
+	
+						<cac:LegalMonetaryTotal>
+							<cbc:PayableAmount currencyID="EUR">2478700.00</cbc:PayableAmount>
+						</cac:LegalMonetaryTotal>
+	
+	<!-- BT-773 - Subappalto (BT-773-Tender) -->
+					<efac:SubcontractingTerm>
+						<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
+					</efac:SubcontractingTerm>
+	<efac:TenderingParty>
+		<cbc:ID schemeName="tendering-party">TPA-0001</cbc:ID>
+	</efac:TenderingParty>
+	<efac:TenderLot>
+		<cbc:ID>LOT-0004</cbc:ID>
+	</efac:TenderLot>
+	<efac:TenderReference>
+		<cbc:ID>PI050824-25 - Lotto n.4</cbc:ID>
+	</efac:TenderReference>
+</efac:LotTender>
+
+						<efac:SettledContract>
+	<!-- OPT-316 - Contract Technical Identifier - Del tipo CON-XXXX-->
+	<cbc:ID schemeName="contract">CON-0001</cbc:ID>
+	<!-- BT-1451 - Winner Decision Date - Data Aggiudicazione -->
+	<cbc:AwardDate>2026-10-15+02:00</cbc:AwardDate>
+	<!-- BT-145 - Contract Conclusion Date -->
+	<cbc:IssueDate>2026-11-25+01:00</cbc:IssueDate>
+	
+				<efac:ContractReference>
+				<!-- BT-150 - Contract Identifier - Titolo Del Contratto - Testo libero. capire come comporlo e che maxlen ha -->
+					<cbc:ID>Convenzione - Lotto n.1</cbc:ID>
+				</efac:ContractReference>
+	
+								<efac:LotTender>
+									<!-- BT-3202 -->
+									<cbc:ID>TEN-0002</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- BT-3202 -->
+									<cbc:ID>TEN-0001</cbc:ID>
+								</efac:LotTender>
+	
+</efac:SettledContract><efac:SettledContract>
+	<!-- OPT-316 - Contract Technical Identifier - Del tipo CON-XXXX-->
+	<cbc:ID schemeName="contract">CON-0002</cbc:ID>
+	<!-- BT-1451 - Winner Decision Date - Data Aggiudicazione -->
+	<cbc:AwardDate>2026-10-15+02:00</cbc:AwardDate>
+	<!-- BT-145 - Contract Conclusion Date -->
+	<cbc:IssueDate>2026-11-25+01:00</cbc:IssueDate>
+	
+				<efac:ContractReference>
+				<!-- BT-150 - Contract Identifier - Titolo Del Contratto - Testo libero. capire come comporlo e che maxlen ha -->
+					<cbc:ID>Convenzione - Lotto n.2</cbc:ID>
+				</efac:ContractReference>
+	
+								<efac:LotTender>
+									<!-- BT-3202 -->
+									<cbc:ID>TEN-0003</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- BT-3202 -->
+									<cbc:ID>TEN-0005</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- BT-3202 -->
+									<cbc:ID>TEN-0004</cbc:ID>
+								</efac:LotTender>
+	
+</efac:SettledContract><efac:SettledContract>
+	<!-- OPT-316 - Contract Technical Identifier - Del tipo CON-XXXX-->
+	<cbc:ID schemeName="contract">CON-0003</cbc:ID>
+	<!-- BT-1451 - Winner Decision Date - Data Aggiudicazione -->
+	<cbc:AwardDate>2026-10-15+02:00</cbc:AwardDate>
+	<!-- BT-145 - Contract Conclusion Date -->
+	<cbc:IssueDate>2026-11-25+01:00</cbc:IssueDate>
+	
+				<efac:ContractReference>
+				<!-- BT-150 - Contract Identifier - Titolo Del Contratto - Testo libero. capire come comporlo e che maxlen ha -->
+					<cbc:ID>Convenzione - Lotto n.3</cbc:ID>
+				</efac:ContractReference>
+	
+								<efac:LotTender>
+									<!-- BT-3202 -->
+									<cbc:ID>TEN-0006</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- BT-3202 -->
+									<cbc:ID>TEN-0007</cbc:ID>
+								</efac:LotTender>
+	
+</efac:SettledContract><efac:SettledContract>
+	<!-- OPT-316 - Contract Technical Identifier - Del tipo CON-XXXX-->
+	<cbc:ID schemeName="contract">CON-0004</cbc:ID>
+	<!-- BT-1451 - Winner Decision Date - Data Aggiudicazione -->
+	<cbc:AwardDate>2026-10-15+02:00</cbc:AwardDate>
+	<!-- BT-145 - Contract Conclusion Date -->
+	<cbc:IssueDate>2026-11-25+01:00</cbc:IssueDate>
+	
+				<efac:ContractReference>
+				<!-- BT-150 - Contract Identifier - Titolo Del Contratto - Testo libero. capire come comporlo e che maxlen ha -->
+					<cbc:ID>Convenzione - Lotto n.4</cbc:ID>
+				</efac:ContractReference>
+	
+								<efac:LotTender>
+									<!-- BT-3202 -->
+									<cbc:ID>TEN-0008</cbc:ID>
+								</efac:LotTender>
+								<efac:LotTender>
+									<!-- BT-3202 -->
+									<cbc:ID>TEN-0009</cbc:ID>
+								</efac:LotTender>
+	
+</efac:SettledContract>
+
+						<efac:TenderingParty>
+	<cbc:ID schemeName="tendering-party">TPA-0001</cbc:ID>
+	<cbc:Name>PENTAX Italia S.r.l.con Unico Socio</cbc:Name>
+	<efac:Tenderer>
+		<cbc:ID schemeName="organization">ORG-0006</cbc:ID>
+		
+	</efac:Tenderer>
+	
+</efac:TenderingParty><efac:TenderingParty>
+	<cbc:ID schemeName="tendering-party">TPA-0002</cbc:ID>
+	<cbc:Name>OLYMPUS ITALIA S.R.L.</cbc:Name>
+	<efac:Tenderer>
+		<cbc:ID schemeName="organization">ORG-0005</cbc:ID>
+		
+	</efac:Tenderer>
+	
+</efac:TenderingParty><efac:TenderingParty>
+	<cbc:ID schemeName="tendering-party">TPA-0003</cbc:ID>
+	<cbc:Name>FUJIFILM HEALTHCARE ITALIA S.P.A.</cbc:Name>
+	<efac:Tenderer>
+		<cbc:ID schemeName="organization">ORG-0004</cbc:ID>
+		
+	</efac:Tenderer>
+	
+</efac:TenderingParty>
+
+					</efac:NoticeResult>
+
+					<efac:NoticeSubType>
+						<!-- OPP-070 - Notice SubType -->
+						<cbc:SubTypeCode listName="notice-subtype">29</cbc:SubTypeCode>
+					</efac:NoticeSubType>
+
+					<efac:Organizations>
+
+						<efac:Organization>
+	
+	
+	<efac:Company>
+		
+		<cac:PartyIdentification>
+			<!-- OPT-200 - ID Org-->
+			<cbc:ID schemeName="organization">ORG-0001</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<!-- BT-500 - Nome ufficiale -->
+			<cbc:Name languageID="ITA">ESTAR - Ente di Supporto Tecnico Amministrativo Regionale</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<!-- BT-513 - Località -->
+			<cbc:CityName>Firenze</cbc:CityName>
+			
+					<!-- BT-512 - Codice Postale -->
+					<cbc:PostalZone>50135</cbc:PostalZone>
+					<!-- BT-507 - NUTS -->
+				    <cbc:CountrySubentityCode listName="nuts">ITI14</cbc:CountrySubentityCode>
+			<cac:Country>
+				<!-- BT-514 - Paese - default ITA-->
+				<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<!-- BT-501 - Numero di registrazione -->
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID>06485540485</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+		<cac:Contact>
+			<cbc:Name>Annalisa Parrini</cbc:Name>
+			<!-- BT-503 - Telefono -->
+			<cbc:Telephone>0553799069</cbc:Telephone>
+			
+			<!-- BT-506 - E-mail -->
+			<cbc:ElectronicMail>estar@postacert.toscana.it</cbc:ElectronicMail>
+		</cac:Contact>
+	</efac:Company>
+</efac:Organization>
+<efac:Organization>
+	
+	
+	<efac:Company>
+		
+		<cac:PartyIdentification>
+			<!-- OPT-200 - ID Org-->
+			<cbc:ID schemeName="organization">ORG-0002</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<!-- BT-500 - Nome ufficiale -->
+			<cbc:Name languageID="ITA">TAR Toscana</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<!-- BT-513 - Località -->
+			<cbc:CityName>Firenze</cbc:CityName>
+			
+					<!-- BT-512 - Codice Postale -->
+					<cbc:PostalZone>50122</cbc:PostalZone>
+					<!-- BT-507 - NUTS -->
+				    <cbc:CountrySubentityCode listName="nuts">ITI14</cbc:CountrySubentityCode>
+			<cac:Country>
+				<!-- BT-514 - Paese - default ITA-->
+				<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<!-- BT-501 - Numero di registrazione -->
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID>80045610484</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+		<cac:Contact>
+			<cbc:Name>TAR Toscana</cbc:Name>
+			<!-- BT-503 - Telefono -->
+			<cbc:Telephone>055267301</cbc:Telephone>
+			
+			<!-- BT-506 - E-mail -->
+			<cbc:ElectronicMail>taraq-sez1@ga-cert.it</cbc:ElectronicMail>
+		</cac:Contact>
+	</efac:Company>
+</efac:Organization>
+<efac:Organization>
+	
+	
+	<efac:Company>
+		
+		<cac:PartyIdentification>
+			<!-- OPT-200 - ID Org-->
+			<cbc:ID schemeName="organization">ORG-0003</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<!-- BT-500 - Nome ufficiale -->
+			<cbc:Name languageID="ITA">ANAC AUTORITA NAZIONALE ANTICORRUZIONE</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<!-- BT-513 - Località -->
+			<cbc:CityName>Roma</cbc:CityName>
+			
+					<!-- BT-512 - Codice Postale -->
+					<cbc:PostalZone>00187</cbc:PostalZone>
+					<!-- BT-507 - NUTS -->
+				    <cbc:CountrySubentityCode listName="nuts">ITI43</cbc:CountrySubentityCode>
+			<cac:Country>
+				<!-- BT-514 - Paese - default ITA-->
+				<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<!-- BT-501 - Numero di registrazione -->
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID>97584460584</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+		<cac:Contact>
+			<cbc:Name>ANAC AUTORITA NAZIONALE ANTICORRUZIONE</cbc:Name>
+			<!-- BT-503 - Telefono -->
+			<cbc:Telephone>06367231</cbc:Telephone>
+			
+			<!-- BT-506 - E-mail -->
+			<cbc:ElectronicMail>protocollo@pec.anticorruzione.it</cbc:ElectronicMail>
+		</cac:Contact>
+	</efac:Company>
+</efac:Organization>
+<efac:Organization>
+	
+	<efbc:ListedOnRegulatedMarketIndicator>true</efbc:ListedOnRegulatedMarketIndicator>
+	<efac:Company>
+		<!-- BT-165-Organization-Company -->
+									  <efbc:CompanySizeCode listName="economic-operator-size">large</efbc:CompanySizeCode>
+		<cac:PartyIdentification>
+			<!-- OPT-200 - ID Org-->
+			<cbc:ID schemeName="organization">ORG-0004</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<!-- BT-500 - Nome ufficiale -->
+			<cbc:Name languageID="ITA">FUJIFILM HEALTHCARE ITALIA S.P.A.</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<!-- BT-513 - Località -->
+			<cbc:CityName>Segrate</cbc:CityName>
+			<!-- BT-512 - Codice Postale -->
+<cbc:PostalZone>20054</cbc:PostalZone><!-- BT-507 - NUTS -->
+						  <cbc:CountrySubentityCode listName="nuts">ITC4C</cbc:CountrySubentityCode>
+			<cac:Country>
+				<!-- BT-514 - Paese - default ITA-->
+				<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<!-- BT-501 - Numero di registrazione -->
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID>09435590154</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+		<cac:Contact>
+			<cbc:Name>FUJIFILM HEALTHCARE ITALIA S.P.A.</cbc:Name>
+			<!-- BT-503 - Telefono -->
+			<cbc:Telephone>02929741</cbc:Telephone>
+			
+			<!-- BT-506 - E-mail -->
+			<cbc:ElectronicMail>ufficiogare@pec.fujifilm.it</cbc:ElectronicMail>
+		</cac:Contact>
+	</efac:Company>
+</efac:Organization>
+<efac:Organization>
+	
+	<efbc:ListedOnRegulatedMarketIndicator>true</efbc:ListedOnRegulatedMarketIndicator>
+	<efac:Company>
+		<!-- BT-165-Organization-Company -->
+									  <efbc:CompanySizeCode listName="economic-operator-size">large</efbc:CompanySizeCode>
+		<cac:PartyIdentification>
+			<!-- OPT-200 - ID Org-->
+			<cbc:ID schemeName="organization">ORG-0005</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<!-- BT-500 - Nome ufficiale -->
+			<cbc:Name languageID="ITA">OLYMPUS ITALIA S.R.L.</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<!-- BT-513 - Località -->
+			<cbc:CityName>SEGRATE</cbc:CityName>
+			<!-- BT-512 - Codice Postale -->
+<cbc:PostalZone>20054</cbc:PostalZone><!-- BT-507 - NUTS -->
+						  <cbc:CountrySubentityCode listName="nuts">ITC4C</cbc:CountrySubentityCode>
+			<cac:Country>
+				<!-- BT-514 - Paese - default ITA-->
+				<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<!-- BT-501 - Numero di registrazione -->
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID>10994940152</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+		<cac:Contact>
+			<cbc:Name>OLYMPUS ITALIA S.R.L.</cbc:Name>
+			<!-- BT-503 - Telefono -->
+			<cbc:Telephone>0226972488</cbc:Telephone>
+			<!-- BT-739 - Fax -->
+<cbc:Telefax>0226972353</cbc:Telefax>
+			<!-- BT-506 - E-mail -->
+			<cbc:ElectronicMail>ufficiogare@pec.olympusitalia.it</cbc:ElectronicMail>
+		</cac:Contact>
+	</efac:Company>
+</efac:Organization>
+<efac:Organization>
+	
+	<efbc:ListedOnRegulatedMarketIndicator>true</efbc:ListedOnRegulatedMarketIndicator>
+	<efac:Company>
+		<!-- BT-165-Organization-Company -->
+									  <efbc:CompanySizeCode listName="economic-operator-size">sme</efbc:CompanySizeCode>
+		<cac:PartyIdentification>
+			<!-- OPT-200 - ID Org-->
+			<cbc:ID schemeName="organization">ORG-0006</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<!-- BT-500 - Nome ufficiale -->
+			<cbc:Name languageID="ITA">PENTAX Italia S.r.l.con Unico Socio</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<!-- BT-513 - Località -->
+			<cbc:CityName>MILANO</cbc:CityName>
+			<!-- BT-512 - Codice Postale -->
+<cbc:PostalZone>20138</cbc:PostalZone><!-- BT-507 - NUTS -->
+						  <cbc:CountrySubentityCode listName="nuts">ITC4C</cbc:CountrySubentityCode>
+			<cac:Country>
+				<!-- BT-514 - Paese - default ITA-->
+				<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<!-- BT-501 - Numero di registrazione -->
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID>11159150157</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+		<cac:Contact>
+			<cbc:Name>PENTAX Italia S.r.l.con Unico Socio</cbc:Name>
+			<!-- BT-503 - Telefono -->
+			<cbc:Telephone>+39025099581</cbc:Telephone>
+			
+			<!-- BT-506 - E-mail -->
+			<cbc:ElectronicMail>garepit@postecert.it</cbc:ElectronicMail>
+		</cac:Contact>
+	</efac:Company>
+</efac:Organization>
+
+
+					</efac:Organizations>
+
+				<efac:Publication><efbc:NoticePublicationID schemeName="ojs-notice-id">00826665-2026</efbc:NoticePublicationID><efbc:GazetteID schemeName="ojs-id">231/2026</efbc:GazetteID><efbc:PublicationDate>2026-11-27+01:00</efbc:PublicationDate></efac:Publication></efext:EformsExtension>
+			</ext:ExtensionContent>
+		</ext:UBLExtension>
+	</ext:UBLExtensions>
+
+	<cbc:UBLVersionID>2.3</cbc:UBLVersionID> <!-- costante -->
+	<!-- Versione SDK -->
+	<cbc:CustomizationID>eforms-sdk-1.13</cbc:CustomizationID>
+	<cbc:ID schemeName="notice-id">cbf1e89a-897e-41d9-b202-19ea801f1f61</cbc:ID>
+	<!-- BT-04 - Procedure Identifier ( UID generato dalla piattaforma ) - Codice Appalto -->
+	<cbc:ContractFolderID>cbf1e89a-897e-41d9-b202-19ea801f1f61</cbc:ContractFolderID>
+	<cbc:IssueDate>2026-11-25Z</cbc:IssueDate> <!-- Notice Dispatch Date - generato a runtime -->
+	<cbc:IssueTime>17:51:56Z</cbc:IssueTime>   <!-- Notice Dispatch Date - generato a runtime -->
+	<cbc:VersionID>03</cbc:VersionID> <!-- Progressivo Contract Award notice -->
+	<!-- BT-01-notice - Base giuridica della procedura -->
+	<cbc:RegulatoryDomain>32014L0024</cbc:RegulatoryDomain>
+
+	<!-- BT-02- Notice Type -->
+	<cbc:NoticeTypeCode listName="result">can-standard</cbc:NoticeTypeCode>
+	<cbc:NoticeLanguageCode listName="language">ITA</cbc:NoticeLanguageCode> <!-- costante -->
+
+	<!-- Esprime il role Buyer -->
+	<cac:ContractingParty>
+		<!-- BT-508 - Buyer Profile URL -->
+<cbc:BuyerProfileURI>http://www.estar.toscana.it </cbc:BuyerProfileURI>
+
+		<cac:ContractingPartyType>
+			<!-- BT-11 - Buyer Legal Type - Forma giuridica del committente -->
+			<cbc:PartyTypeCode listName="buyer-legal-type">body-pl-ra</cbc:PartyTypeCode>
+		</cac:ContractingPartyType>
+
+		<!-- BT-740 - Buyer Contracting Type -->
+		
+
+		<cac:ContractingActivity>
+			<!-- BT-10 - Activity Authority - Attività dell'amministrazione aggiudicatrice --> <cbc:ActivityTypeCode listName="authority-activity">health</cbc:ActivityTypeCode>
+		</cac:ContractingActivity>
+		<cac:Party>
+			<cac:PartyIdentification>
+				<!-- ID — Acquirente -->
+				<cbc:ID schemeName="organization">ORG-0001</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:ServiceProviderParty>
+				<!-- OPT-030-Procedure-SProvider -->
+				<cbc:ServiceTypeCode listName="organisation-role">serv-prov</cbc:ServiceTypeCode>
+				<cac:Party>
+					<cac:PartyIdentification>
+						<!-- ID - ANAC -->
+						<cbc:ID schemeName="organization">ORG-0003</cbc:ID>
+					</cac:PartyIdentification>
+				</cac:Party>
+			</cac:ServiceProviderParty>
+		</cac:Party>
+	</cac:ContractingParty>
+
+	<cac:TenderingProcess>
+		<ext:UBLExtensions>
+			<ext:UBLExtension>
+				<ext:ExtensionContent>
+					<efext:EformsExtension>
+						<!-- BT-634 - La procedura o il lotto in questione, annullata/o o senza esito, sarà indetta/o nuovamente -->
+						<efbc:ProcedureRelaunchIndicator>false</efbc:ProcedureRelaunchIndicator>
+					</efext:EformsExtension>
+				</ext:ExtensionContent>
+			</ext:UBLExtension>
+		</ext:UBLExtensions>
+		<!-- BT-105 - Tipo di procedura -->
+		<cbc:ProcedureCode listName="procurement-procedure-type">open</cbc:ProcedureCode>
+
+		<cac:ProcessJustification>
+												 <!-- BT-106 - La procedura è accelerata -->
+												 <cbc:ProcessReasonCode listName="accelerated-procedure">false</cbc:ProcessReasonCode></cac:ProcessJustification>
+	</cac:TenderingProcess>
+
+	<cac:ProcurementProject>
+		
+		<!-- BT-21 - Titolo procedura -->
+		<cbc:Name languageID="ITA">STRUMENTAZIONE FLESSIBILE PER ENDOSCOPIA </cbc:Name>
+		<!-- BT-24 - Descrizione procedura -->
+		<cbc:Description languageID="ITA">PROCEDURA APERTA PER LA STIPULA DI UN ACCORDO QUADRO DI DURATA QUADRIENNALE PER LA FORNITURA DI “STRUMENTAZIONE FLESSIBILE PER ENDOSCOPIA (IN ACQUISTO E LOCAZIONE QUINQUENNALE)” DA DESTINARE ALLE AA.SS. DELLA REGIONE TOSCANA E ALLA AST ANCONA.                        </cbc:Description>
+		<!-- BT-23 - Natura dell'appalto / Tipo di appalto -->
+		<cbc:ProcurementTypeCode listName="contract-nature">supplies</cbc:ProcurementTypeCode>
+
+		
+				<cac:RequestedTenderTotal>
+							<ext:UBLExtensions>
+								<ext:UBLExtension>
+									<ext:ExtensionContent>
+										<efext:EformsExtension>
+											<!-- BT-271 - Framework Maximum Value -->
+											<efbc:FrameworkMaximumAmount currencyID="EUR">65226531.25</efbc:FrameworkMaximumAmount>
+										</efext:EformsExtension>
+									</ext:ExtensionContent>
+								</ext:UBLExtension>
+							</ext:UBLExtensions><!-- BT-27 - Valore stimato lotto -->
+					<cbc:EstimatedOverallContractAmount currencyID="EUR">65226531.25</cbc:EstimatedOverallContractAmount>
+				</cac:RequestedTenderTotal>
+
+		<cac:MainCommodityClassification>
+			<!-- BT-26 + BT-262 - Tipo di Classificatore/ Classificazione principale -->
+			<cbc:ItemClassificationCode listName="cpv">33168000</cbc:ItemClassificationCode>
+		</cac:MainCommodityClassification>
+
+		<cac:RealizedLocation> 
+						<!-- BT-728-Procedure - Description (LanguageID fisso a ITA, valore fisso "Informazioni Supplementari") -->
+						<cbc:Description languageID="ITA">Informazioni supplementari</cbc:Description>
+						<cac:Address>
+							<!-- BT-5071-Procedure - CountrySubentityCode (Codice NUTS Luogo ISTAT) -->
+							<cbc:CountrySubentityCode listName="nuts">ITI14</cbc:CountrySubentityCode>
+							<cac:Country>
+								<!-- BT-5141-Procedure - IdentificationCode (Fisso ITA) -->
+								<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+							</cac:Country>
+						</cac:Address>
+				</cac:RealizedLocation>
+	</cac:ProcurementProject>
+
+	<!-- 1..N - Tutti i lotti della gara -->
+	<cac:ProcurementProjectLot>
+	<cbc:ID schemeName="Lot">LOT-0001</cbc:ID>
+
+	<cac:TenderingTerms>
+
+		<!-- (BT-60-Lot) - L'appalto è finanziato almeno in parte da fondi dell'Unione europea -->
+		<cbc:FundingProgramCode listName="eu-funded">no-eu-funds</cbc:FundingProgramCode>
+		<cac:AwardingTerms>
+			<cac:AwardingCriterion>
+				<!-- BT-543 - Descrizione del metodo da utilizzare se la ponderazione non può essere espressa da criteri
+					"Punteggio Economico: XX - Punteggio Tecnico: YY" -->
+				<cbc:CalculationExpression languageID="ITA">Punteggio Economico: 30.00 - Punteggio Tecnico: 70.00</cbc:CalculationExpression>
+				<cac:SubordinateAwardingCriterion>
+					<cbc:AwardingCriterionTypeCode listName="award-criterion-type">quality</cbc:AwardingCriterionTypeCode>
+					<cbc:Description languageID="ITA">Offerta economicamente più vantaggiosa</cbc:Description>
+				</cac:SubordinateAwardingCriterion>
+			</cac:AwardingCriterion>
+		</cac:AwardingTerms>
+
+		<!-- (OPT-301) AdditionalInformationParty -->
+		
+
+		<!-- Organismo di ricorso. -->
+		<cac:AppealTerms>
+			<!-- BT-99-Lot PresentationPeriod -->
+					 <cac:PresentationPeriod>
+						<cbc:Description languageID="ITA">Vedi capitolato</cbc:Description>
+					 </cac:PresentationPeriod>
+			<cac:AppealReceiverParty>
+				<cac:PartyIdentification>
+					<cbc:ID>ORG-0002</cbc:ID>
+				</cac:PartyIdentification>
+			</cac:AppealReceiverParty>
+		</cac:AppealTerms>
+
+	</cac:TenderingTerms>
+
+	<cac:TenderingProcess>
+		<!-- BT-115 - GPA Coverage - L'appalto è soggetto all'accordo sugli appalti pubblici - costante -->
+		
+					<cbc:GovernmentAgreementConstraintIndicator>false</cbc:GovernmentAgreementConstraintIndicator>
+		
+					<cac:AuctionTerms>
+						<!-- BT-767 - Viene utilizzata un’asta elettronica -->
+						<cbc:AuctionConstraintIndicator>false</cbc:AuctionConstraintIndicator>
+					</cac:AuctionTerms>
+				
+		<cac:ContractingSystem>
+							<!-- (BT-765-Lot) - è una procedura negoziata all'interno di un accordo quadro -->
+							<cbc:ContractingSystemTypeCode listName="framework-agreement">fa-wo-rc</cbc:ContractingSystemTypeCode>
+						</cac:ContractingSystem>
+						<cac:ContractingSystem>
+							<!-- BT-766-Lot - è coinvolto un sistema dinamico di acquisizione -->
+							<cbc:ContractingSystemTypeCode listName="dps-usage">none</cbc:ContractingSystemTypeCode>
+						</cac:ContractingSystem>
+	</cac:TenderingProcess>
+
+	<cac:ProcurementProject>
+		<!--(BT-22-Lot) - numero lotto -->
+		<cbc:ID schemeName="InternalID">1</cbc:ID>
+		<!-- Descrizione (BT-24-Lot) - descrizione lotto -->
+		<cbc:Name languageID="ITA">ENDOSCOPIA DIGESTIVA</cbc:Name>
+		<!-- Descrizione (BT-24-Lot) - descrizione lotto -->
+		<cbc:Description languageID="ITA">ENDOSCOPIA DIGESTIVA</cbc:Description>
+		<!-- BT-23 - lo stesso usato per la gara -->
+		<cbc:ProcurementTypeCode listName="contract-nature">supplies</cbc:ProcurementTypeCode>
+
+		
+				<cac:RequestedTenderTotal>
+					<!-- BT-27 - Valore stimato lotto -->
+					<cbc:EstimatedOverallContractAmount currencyID="EUR">25355743.75</cbc:EstimatedOverallContractAmount>
+				</cac:RequestedTenderTotal>
+
+		<cac:MainCommodityClassification>
+			<!-- CPV del lotto in caso di alcuni modelli in cui è richiesto o verrà utilizzata la CPV di procedura -->
+			<cbc:ItemClassificationCode listName="cpv">33168000</cbc:ItemClassificationCode>
+		</cac:MainCommodityClassification>
+		
+		<cac:RealizedLocation>
+			<!-- BT-728 - Description (LanguageID fisso a ITA, valore fisso "Informazioni Supplementari") -->
+			<cbc:Description languageID="ITA">Informazioni supplementari</cbc:Description>
+			<cac:Address>
+				<!-- BT-5071 - Place Performance Country Subdivision -->
+				<cbc:CountrySubentityCode listName="nuts">ITI14</cbc:CountrySubentityCode>
+				<cac:Country>
+				    <!-- BT-5141 - Place Performance Country Code -->
+					<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:Address>
+			</cac:RealizedLocation>
+		
+	</cac:ProcurementProject>
+
+</cac:ProcurementProjectLot>
+<cac:ProcurementProjectLot>
+	<cbc:ID schemeName="Lot">LOT-0002</cbc:ID>
+
+	<cac:TenderingTerms>
+
+		<!-- (BT-60-Lot) - L'appalto è finanziato almeno in parte da fondi dell'Unione europea -->
+		<cbc:FundingProgramCode listName="eu-funded">no-eu-funds</cbc:FundingProgramCode>
+		<cac:AwardingTerms>
+			<cac:AwardingCriterion>
+				<!-- BT-543 - Descrizione del metodo da utilizzare se la ponderazione non può essere espressa da criteri
+					"Punteggio Economico: XX - Punteggio Tecnico: YY" -->
+				<cbc:CalculationExpression languageID="ITA">Punteggio Economico: 30.00 - Punteggio Tecnico: 70.00</cbc:CalculationExpression>
+				<cac:SubordinateAwardingCriterion>
+					<cbc:AwardingCriterionTypeCode listName="award-criterion-type">quality</cbc:AwardingCriterionTypeCode>
+					<cbc:Description languageID="ITA">Offerta economicamente più vantaggiosa</cbc:Description>
+				</cac:SubordinateAwardingCriterion>
+			</cac:AwardingCriterion>
+		</cac:AwardingTerms>
+
+		<!-- (OPT-301) AdditionalInformationParty -->
+		
+
+		<!-- Organismo di ricorso. -->
+		<cac:AppealTerms>
+			<!-- BT-99-Lot PresentationPeriod -->
+					 <cac:PresentationPeriod>
+						<cbc:Description languageID="ITA">Vedi capitolato</cbc:Description>
+					 </cac:PresentationPeriod>
+			<cac:AppealReceiverParty>
+				<cac:PartyIdentification>
+					<cbc:ID>ORG-0002</cbc:ID>
+				</cac:PartyIdentification>
+			</cac:AppealReceiverParty>
+		</cac:AppealTerms>
+
+	</cac:TenderingTerms>
+
+	<cac:TenderingProcess>
+		<!-- BT-115 - GPA Coverage - L'appalto è soggetto all'accordo sugli appalti pubblici - costante -->
+		
+					<cbc:GovernmentAgreementConstraintIndicator>false</cbc:GovernmentAgreementConstraintIndicator>
+		
+					<cac:AuctionTerms>
+						<!-- BT-767 - Viene utilizzata un’asta elettronica -->
+						<cbc:AuctionConstraintIndicator>false</cbc:AuctionConstraintIndicator>
+					</cac:AuctionTerms>
+				
+		<cac:ContractingSystem>
+							<!-- (BT-765-Lot) - è una procedura negoziata all'interno di un accordo quadro -->
+							<cbc:ContractingSystemTypeCode listName="framework-agreement">fa-wo-rc</cbc:ContractingSystemTypeCode>
+						</cac:ContractingSystem>
+						<cac:ContractingSystem>
+							<!-- BT-766-Lot - è coinvolto un sistema dinamico di acquisizione -->
+							<cbc:ContractingSystemTypeCode listName="dps-usage">none</cbc:ContractingSystemTypeCode>
+						</cac:ContractingSystem>
+	</cac:TenderingProcess>
+
+	<cac:ProcurementProject>
+		<!--(BT-22-Lot) - numero lotto -->
+		<cbc:ID schemeName="InternalID">2</cbc:ID>
+		<!-- Descrizione (BT-24-Lot) - descrizione lotto -->
+		<cbc:Name languageID="ITA">ENDOSCOPIA DELLE VIE RESPIRATORIE</cbc:Name>
+		<!-- Descrizione (BT-24-Lot) - descrizione lotto -->
+		<cbc:Description languageID="ITA">ENDOSCOPIA DELLE VIE RESPIRATORIE</cbc:Description>
+		<!-- BT-23 - lo stesso usato per la gara -->
+		<cbc:ProcurementTypeCode listName="contract-nature">supplies</cbc:ProcurementTypeCode>
+
+		
+				<cac:RequestedTenderTotal>
+					<!-- BT-27 - Valore stimato lotto -->
+					<cbc:EstimatedOverallContractAmount currencyID="EUR">16421875.00</cbc:EstimatedOverallContractAmount>
+				</cac:RequestedTenderTotal>
+
+		<cac:MainCommodityClassification>
+			<!-- CPV del lotto in caso di alcuni modelli in cui è richiesto o verrà utilizzata la CPV di procedura -->
+			<cbc:ItemClassificationCode listName="cpv">33168000</cbc:ItemClassificationCode>
+		</cac:MainCommodityClassification>
+		
+		<cac:RealizedLocation>
+			<!-- BT-728 - Description (LanguageID fisso a ITA, valore fisso "Informazioni Supplementari") -->
+			<cbc:Description languageID="ITA">Informazioni supplementari</cbc:Description>
+			<cac:Address>
+				<!-- BT-5071 - Place Performance Country Subdivision -->
+				<cbc:CountrySubentityCode listName="nuts">ITI14</cbc:CountrySubentityCode>
+				<cac:Country>
+				    <!-- BT-5141 - Place Performance Country Code -->
+					<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:Address>
+			</cac:RealizedLocation>
+		
+	</cac:ProcurementProject>
+
+</cac:ProcurementProjectLot>
+<cac:ProcurementProjectLot>
+	<cbc:ID schemeName="Lot">LOT-0003</cbc:ID>
+
+	<cac:TenderingTerms>
+
+		<!-- (BT-60-Lot) - L'appalto è finanziato almeno in parte da fondi dell'Unione europea -->
+		<cbc:FundingProgramCode listName="eu-funded">no-eu-funds</cbc:FundingProgramCode>
+		<cac:AwardingTerms>
+			<cac:AwardingCriterion>
+				<!-- BT-543 - Descrizione del metodo da utilizzare se la ponderazione non può essere espressa da criteri
+					"Punteggio Economico: XX - Punteggio Tecnico: YY" -->
+				<cbc:CalculationExpression languageID="ITA">Punteggio Economico: 30.00 - Punteggio Tecnico: 70.00</cbc:CalculationExpression>
+				<cac:SubordinateAwardingCriterion>
+					<cbc:AwardingCriterionTypeCode listName="award-criterion-type">quality</cbc:AwardingCriterionTypeCode>
+					<cbc:Description languageID="ITA">Offerta economicamente più vantaggiosa</cbc:Description>
+				</cac:SubordinateAwardingCriterion>
+			</cac:AwardingCriterion>
+		</cac:AwardingTerms>
+
+		<!-- (OPT-301) AdditionalInformationParty -->
+		
+
+		<!-- Organismo di ricorso. -->
+		<cac:AppealTerms>
+			<!-- BT-99-Lot PresentationPeriod -->
+					 <cac:PresentationPeriod>
+						<cbc:Description languageID="ITA">Vedi capitolato</cbc:Description>
+					 </cac:PresentationPeriod>
+			<cac:AppealReceiverParty>
+				<cac:PartyIdentification>
+					<cbc:ID>ORG-0002</cbc:ID>
+				</cac:PartyIdentification>
+			</cac:AppealReceiverParty>
+		</cac:AppealTerms>
+
+	</cac:TenderingTerms>
+
+	<cac:TenderingProcess>
+		<!-- BT-115 - GPA Coverage - L'appalto è soggetto all'accordo sugli appalti pubblici - costante -->
+		
+					<cbc:GovernmentAgreementConstraintIndicator>false</cbc:GovernmentAgreementConstraintIndicator>
+		
+					<cac:AuctionTerms>
+						<!-- BT-767 - Viene utilizzata un’asta elettronica -->
+						<cbc:AuctionConstraintIndicator>false</cbc:AuctionConstraintIndicator>
+					</cac:AuctionTerms>
+				
+		<cac:ContractingSystem>
+							<!-- (BT-765-Lot) - è una procedura negoziata all'interno di un accordo quadro -->
+							<cbc:ContractingSystemTypeCode listName="framework-agreement">fa-wo-rc</cbc:ContractingSystemTypeCode>
+						</cac:ContractingSystem>
+						<cac:ContractingSystem>
+							<!-- BT-766-Lot - è coinvolto un sistema dinamico di acquisizione -->
+							<cbc:ContractingSystemTypeCode listName="dps-usage">none</cbc:ContractingSystemTypeCode>
+						</cac:ContractingSystem>
+	</cac:TenderingProcess>
+
+	<cac:ProcurementProject>
+		<!--(BT-22-Lot) - numero lotto -->
+		<cbc:ID schemeName="InternalID">3</cbc:ID>
+		<!-- Descrizione (BT-24-Lot) - descrizione lotto -->
+		<cbc:Name languageID="ITA">STRUMENTAZIONE PER ECOGRAFIA ENDOSCOPICA</cbc:Name>
+		<!-- Descrizione (BT-24-Lot) - descrizione lotto -->
+		<cbc:Description languageID="ITA">STRUMENTAZIONE PER ECOGRAFIA ENDOSCOPICA</cbc:Description>
+		<!-- BT-23 - lo stesso usato per la gara -->
+		<cbc:ProcurementTypeCode listName="contract-nature">supplies</cbc:ProcurementTypeCode>
+
+		
+				<cac:RequestedTenderTotal>
+					<!-- BT-27 - Valore stimato lotto -->
+					<cbc:EstimatedOverallContractAmount currencyID="EUR">13833612.50</cbc:EstimatedOverallContractAmount>
+				</cac:RequestedTenderTotal>
+
+		<cac:MainCommodityClassification>
+			<!-- CPV del lotto in caso di alcuni modelli in cui è richiesto o verrà utilizzata la CPV di procedura -->
+			<cbc:ItemClassificationCode listName="cpv">33168000</cbc:ItemClassificationCode>
+		</cac:MainCommodityClassification>
+		
+		<cac:RealizedLocation>
+			<!-- BT-728 - Description (LanguageID fisso a ITA, valore fisso "Informazioni Supplementari") -->
+			<cbc:Description languageID="ITA">Informazioni supplementari</cbc:Description>
+			<cac:Address>
+				<!-- BT-5071 - Place Performance Country Subdivision -->
+				<cbc:CountrySubentityCode listName="nuts">ITI14</cbc:CountrySubentityCode>
+				<cac:Country>
+				    <!-- BT-5141 - Place Performance Country Code -->
+					<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:Address>
+			</cac:RealizedLocation>
+		
+	</cac:ProcurementProject>
+
+</cac:ProcurementProjectLot>
+<cac:ProcurementProjectLot>
+	<cbc:ID schemeName="Lot">LOT-0004</cbc:ID>
+
+	<cac:TenderingTerms>
+
+		<!-- (BT-60-Lot) - L'appalto è finanziato almeno in parte da fondi dell'Unione europea -->
+		<cbc:FundingProgramCode listName="eu-funded">no-eu-funds</cbc:FundingProgramCode>
+		<cac:AwardingTerms>
+			<cac:AwardingCriterion>
+				<!-- BT-543 - Descrizione del metodo da utilizzare se la ponderazione non può essere espressa da criteri
+					"Punteggio Economico: XX - Punteggio Tecnico: YY" -->
+				<cbc:CalculationExpression languageID="ITA">Punteggio Economico: 30.00 - Punteggio Tecnico: 70.00</cbc:CalculationExpression>
+				<cac:SubordinateAwardingCriterion>
+					<cbc:AwardingCriterionTypeCode listName="award-criterion-type">quality</cbc:AwardingCriterionTypeCode>
+					<cbc:Description languageID="ITA">Offerta economicamente più vantaggiosa</cbc:Description>
+				</cac:SubordinateAwardingCriterion>
+			</cac:AwardingCriterion>
+		</cac:AwardingTerms>
+
+		<!-- (OPT-301) AdditionalInformationParty -->
+		
+
+		<!-- Organismo di ricorso. -->
+		<cac:AppealTerms>
+			<!-- BT-99-Lot PresentationPeriod -->
+					 <cac:PresentationPeriod>
+						<cbc:Description languageID="ITA">Vedi capitolato</cbc:Description>
+					 </cac:PresentationPeriod>
+			<cac:AppealReceiverParty>
+				<cac:PartyIdentification>
+					<cbc:ID>ORG-0002</cbc:ID>
+				</cac:PartyIdentification>
+			</cac:AppealReceiverParty>
+		</cac:AppealTerms>
+
+	</cac:TenderingTerms>
+
+	<cac:TenderingProcess>
+		<!-- BT-115 - GPA Coverage - L'appalto è soggetto all'accordo sugli appalti pubblici - costante -->
+		
+					<cbc:GovernmentAgreementConstraintIndicator>false</cbc:GovernmentAgreementConstraintIndicator>
+		
+					<cac:AuctionTerms>
+						<!-- BT-767 - Viene utilizzata un’asta elettronica -->
+						<cbc:AuctionConstraintIndicator>false</cbc:AuctionConstraintIndicator>
+					</cac:AuctionTerms>
+				
+		<cac:ContractingSystem>
+							<!-- (BT-765-Lot) - è una procedura negoziata all'interno di un accordo quadro -->
+							<cbc:ContractingSystemTypeCode listName="framework-agreement">fa-wo-rc</cbc:ContractingSystemTypeCode>
+						</cac:ContractingSystem>
+						<cac:ContractingSystem>
+							<!-- BT-766-Lot - è coinvolto un sistema dinamico di acquisizione -->
+							<cbc:ContractingSystemTypeCode listName="dps-usage">none</cbc:ContractingSystemTypeCode>
+						</cac:ContractingSystem>
+	</cac:TenderingProcess>
+
+	<cac:ProcurementProject>
+		<!--(BT-22-Lot) - numero lotto -->
+		<cbc:ID schemeName="InternalID">4</cbc:ID>
+		<!-- Descrizione (BT-24-Lot) - descrizione lotto -->
+		<cbc:Name languageID="ITA">ENDOSCOPIA DELLE VIE RESPIRATORIE - STRUMENTI A FIBRE</cbc:Name>
+		<!-- Descrizione (BT-24-Lot) - descrizione lotto -->
+		<cbc:Description languageID="ITA">ENDOSCOPIA DELLE VIE RESPIRATORIE - STRUMENTI A FIBRE</cbc:Description>
+		<!-- BT-23 - lo stesso usato per la gara -->
+		<cbc:ProcurementTypeCode listName="contract-nature">supplies</cbc:ProcurementTypeCode>
+
+		
+				<cac:RequestedTenderTotal>
+					<!-- BT-27 - Valore stimato lotto -->
+					<cbc:EstimatedOverallContractAmount currencyID="EUR">9615300.00</cbc:EstimatedOverallContractAmount>
+				</cac:RequestedTenderTotal>
+
+		<cac:MainCommodityClassification>
+			<!-- CPV del lotto in caso di alcuni modelli in cui è richiesto o verrà utilizzata la CPV di procedura -->
+			<cbc:ItemClassificationCode listName="cpv">33168000</cbc:ItemClassificationCode>
+		</cac:MainCommodityClassification>
+		
+		<cac:RealizedLocation>
+			<!-- BT-728 - Description (LanguageID fisso a ITA, valore fisso "Informazioni Supplementari") -->
+			<cbc:Description languageID="ITA">Informazioni supplementari</cbc:Description>
+			<cac:Address>
+				<!-- BT-5071 - Place Performance Country Subdivision -->
+				<cbc:CountrySubentityCode listName="nuts">ITI14</cbc:CountrySubentityCode>
+				<cac:Country>
+				    <!-- BT-5141 - Place Performance Country Code -->
+					<cbc:IdentificationCode listName="country">ITA</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:Address>
+			</cac:RealizedLocation>
+		
+	</cac:ProcurementProject>
+
+</cac:ProcurementProjectLot>
+
+
+	<cac:TenderResult>
+		<!-- BT-1451 -->
+		<cbc:AwardDate>2026-10-15Z</cbc:AwardDate>
+	</cac:TenderResult>
+
+</ContractAwardNotice>

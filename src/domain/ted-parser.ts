@@ -1,10 +1,10 @@
 import { toIso2Country, type NormalizedTender } from './tender-schema.js';
 
-function isRecord(value: unknown): value is Record<string, unknown> {
+export function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
-function pickPreferredText(map: unknown): string | null {
+export function pickPreferredText(map: unknown): string | null {
   if (typeof map === 'string') {
     const trimmed = map.trim();
     return trimmed.length > 0 ? trimmed : null;
@@ -31,7 +31,7 @@ function pickPreferredText(map: unknown): string | null {
   return null;
 }
 
-function extractFirstString(value: unknown): string | null {
+export function extractFirstString(value: unknown): string | null {
   if (typeof value === 'string') {
     const trimmed = value.trim();
     return trimmed.length > 0 ? trimmed : null;
@@ -46,7 +46,7 @@ function extractFirstString(value: unknown): string | null {
   return null;
 }
 
-function stripTimezoneToIsoDate(value: unknown): string | null {
+export function stripTimezoneToIsoDate(value: unknown): string | null {
   const raw = extractFirstString(value);
   if (!raw) {
     return null;
@@ -99,7 +99,7 @@ function parseLotEstimatedValueSum(value: unknown): number | null {
   return hasValidValue ? Math.round(sum * 100) / 100 : null;
 }
 
-function parseCpvCodes(value: unknown): string[] {
+export function parseCpvCodes(value: unknown): string[] {
   if (!Array.isArray(value)) {
     return [];
   }
@@ -117,7 +117,7 @@ function parseCpvCodes(value: unknown): string[] {
   return result;
 }
 
-function resolveDocumentUrl(links: unknown, tenderId: string): string {
+export function resolveDocumentUrl(links: unknown, tenderId: string): string {
   if (isRecord(links) && isRecord(links.html)) {
     const engUrl = extractFirstString(links.html.ENG ?? links.html.eng);
     if (engUrl) {

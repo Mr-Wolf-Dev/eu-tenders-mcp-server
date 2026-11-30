@@ -12,3 +12,10 @@
 - **Pay-Per-Event (PPE):** Monetization model charging per discrete business outcome (such as extracting a tender or executing an MCP query) rather than raw compute duration.
 - **Standby Mode:** Always-ready HTTP server mode serving Model Context Protocol (MCP) tool calls on demand.
 - **Test Seam:** A pre-agreed public boundary where behavioral tests observe module outputs without coupling to internal implementation details.
+- **Contract Award Notice (CAN):** A notice announcing the result of a procedure (eForms types `can-standard`, `can-social`, `can-desg`). Represented as one **AwardNotice** record per notice, with a `lots[]` breakdown.
+- **Lot Result:** The outcome of one lot of an award notice: `awarded` (`selec-w`), `no-award` (`clos-nw`), `open` (`open-nw`) or `unknown`, with winners, received submissions, value and framework maximum.
+- **Winner:** An economic operator that won at least one lot, identified by `country` + `nationalId` (the name is not a reliable key: Italian notices sometimes describe a whole consortium in it).
+- **Withheld Value:** A placeholder amount (`-1`, `0`, `0.01`, `1`) published instead of the real one; emitted as `null` with `valueWithheld: true`.
+- **Framework Maximum:** The maximum value of a framework agreement (BT-709), kept apart from the awarded value.
+- **Contract Notice Link:** The original call for tenders of an award, found by procedure identifier, previous-notice reference or buyer internal reference (with matching buyer ID); the method is recorded in `contractNoticeMethod`.
+- **Legacy Notice:** A notice published before eForms (before about March 2024) without structured winner data; out of scope for award extraction.

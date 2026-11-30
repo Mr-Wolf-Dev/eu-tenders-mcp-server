@@ -1,3 +1,4 @@
+import { cpvMatchesHierarchically } from './cpv.js';
 import type { FilterCriteria, NormalizedTender } from './tender-schema.js';
 
 function matchesCriteria(tender: NormalizedTender, criteria: FilterCriteria): boolean {
@@ -11,7 +12,7 @@ function matchesCriteria(tender: NormalizedTender, criteria: FilterCriteria): bo
 
   if (criteria.cpvCodes.length > 0) {
     const matched = tender.cpvCodes.some((cpv) =>
-      criteria.cpvCodes.some((prefix) => cpv.startsWith(prefix)),
+      criteria.cpvCodes.some((code) => cpvMatchesHierarchically(cpv, code)),
     );
     if (!matched) {
       return false;

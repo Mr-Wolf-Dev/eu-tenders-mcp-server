@@ -10,7 +10,7 @@ export async function main(): Promise<void> {
   const billing = createApifyBillingMeter();
 
   if (process.env.MCP_TRANSPORT === 'stdio' || process.argv.includes('--stdio')) {
-    const server = createConfiguredMcpServer({ source, billing });
+    const server = createConfiguredMcpServer({ source, awardSource: source, billing });
     const transport = new StdioServerTransport();
     await server.connect(transport);
     return;
@@ -23,7 +23,7 @@ export async function main(): Promise<void> {
   if (isStandby) {
     const port = Number(process.env.ACTOR_STANDBY_PORT ?? 4321);
     console.log(`Starting MCP Standby server on port ${port}`);
-    const server = createMcpHttpServer({ source, billing });
+    const server = createMcpHttpServer({ source, awardSource: source, billing });
 
     await new Promise<void>((resolve) => {
       server.listen(port, () => resolve());

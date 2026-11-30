@@ -1,7 +1,7 @@
 {
   "actorOutputSchemaVersion": 1,
-  "title": "EU Public Tenders & Grants Monitor Output",
-  "description": "Normalized European public procurement tenders extracted from TED Europa.",
+  "title": "EU TED Tenders Output",
+  "description": "Normalized European public procurement notices from TED Europa: calls for tenders or contract award notices.",
   "type": "object",
   "properties": {
     "overview": {
@@ -9,6 +9,12 @@
       "title": "Tenders Overview",
       "description": "Table view of extracted and normalized EU tenders.",
       "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "awards": {
+      "type": "string",
+      "title": "Awards Overview",
+      "description": "Table view of contract award notices (noticeKind: award).",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=awards"
     },
     "dataset": {
       "type": "string",

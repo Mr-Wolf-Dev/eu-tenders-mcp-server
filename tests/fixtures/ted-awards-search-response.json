@@ -1,0 +1,561 @@
+{
+  "totalNoticeCount": 8,
+  "notices": [
+    {
+      "notice-type": "can-standard",
+      "publication-number": "818421-2026",
+      "winner-country": ["BEL"],
+      "result-lot-identifier": ["LOT-0002", "LOT-0001"],
+      "procedure-identifier": "726ab5fd-20a4-4d05-9ec5-efe952efe548",
+      "winner-identifier": ["0415953915"],
+      "publication-date": "2026-11-25+01:00",
+      "BT-142-LotResult": ["selec-w", "open-nw"],
+      "received-submissions-type-code": ["tenders"],
+      "links": {
+        "html": {
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/818421-2026"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/818421-2026/xml"
+        }
+      },
+      "framework-agreement-lot": ["fa-wo-rc", "fa-wo-rc"],
+      "winner-size": ["large"],
+      "buyer-country": ["BEL"],
+      "received-submissions-type-val": ["3"],
+      "tender-value-cur": ["EUR"],
+      "tender-value": ["374750"],
+      "procedure-type": "open",
+      "classification-cpv": ["45252124", "63721300", "90513700", "45252124", "45252124"],
+      "buyer-name": {
+        "nld": ["De Vlaamse Waterweg nv"]
+      },
+      "framework-value-notice": "3000000",
+      "organisation-name-tenderer": {
+        "nld": ["nv Ghent Dredging"]
+      },
+      "winner-name": {
+        "nld": ["nv Ghent Dredging"]
+      },
+      "notice-title": {
+        "eng": "Belgium – Dredging and pumping works – Raamovereenkomst voor het uitvoeren van baggerwerken en slibslepen op de waterlopen beheerd door de afdeling Regio West van De Vlaamse Waterweg nv."
+      },
+      "buyer-identifier": ["0216173309_5672"],
+      "internal-identifier-proc": "ARW-21-002",
+      "BT-709-LotResult": ["3000000"]
+    },
+    {
+      "notice-type": "can-standard",
+      "publication-number": "822313-2026",
+      "result-value-notice": "900000",
+      "winner-country": ["SWE"],
+      "result-lot-identifier": ["LOT-0001", "LOT-0002"],
+      "procedure-identifier": "f1244778-c4db-4536-ac61-1c0fb39c35f5",
+      "winner-identifier": ["5568823404"],
+      "publication-date": "2026-11-26+01:00",
+      "BT-142-LotResult": ["selec-w", "selec-w"],
+      "received-submissions-type-code": ["tenders", "tenders"],
+      "winner-decision-date": ["2026-10-16Z", "2026-10-16Z"],
+      "links": {
+        "html": {
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/822313-2026"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/822313-2026/xml"
+        }
+      },
+      "previous-notice-id-proc": ["213b652a-8a53-49c7-b737-23b03ab7de7c-01"],
+      "framework-agreement-lot": ["none", "none"],
+      "winner-size": ["small"],
+      "buyer-country": ["SWE"],
+      "received-submissions-type-val": ["1", "1"],
+      "tender-value-cur": ["SEK"],
+      "tender-value": ["900000", "900000"],
+      "procedure-type": "open",
+      "classification-cpv": [
+        "79311200",
+        "79311300",
+        "79315000",
+        "79311200",
+        "79311200",
+        "79311300",
+        "79315000",
+        "79311300",
+        "79315000"
+      ],
+      "buyer-name": {
+        "swe": ["Göteborgs universitet"]
+      },
+      "organisation-name-tenderer": {
+        "swe": ["Institutet för kvalitetsindikatorer Fenix AB"]
+      },
+      "winner-name": {
+        "swe": [
+          "Institutet för kvalitetsindikatorer Fenix AB",
+          "Institutet för kvalitetsindikatorer Fenix AB"
+        ]
+      },
+      "notice-title": {
+        "eng": "Sweden – Survey conduction services – Enkätundersökning - Treårspanelen"
+      },
+      "result-value-cur-notice": "SEK",
+      "buyer-identifier": ["2021003153"],
+      "internal-identifier-proc": "EUI 26 038"
+    },
+    {
+      "notice-type": "can-standard",
+      "publication-number": "823233-2026",
+      "framework-agreement-lot": ["none"],
+      "result-lot-identifier": ["LOT-0001"],
+      "procedure-identifier": "6717c50c-0216-4226-9180-a86f30993c63",
+      "buyer-country": ["ITA"],
+      "received-submissions-type-val": ["0"],
+      "procedure-type": "open",
+      "classification-cpv": ["34121100", "34121100"],
+      "publication-date": "2026-11-26+01:00",
+      "BT-142-LotResult": ["clos-nw"],
+      "received-submissions-type-code": ["part-req"],
+      "buyer-name": {
+        "ita": ["Società Unica Abruzzese di Trasporto (TUA) S.p.A"]
+      },
+      "links": {
+        "html": {
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/823233-2026"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/823233-2026/xml"
+        }
+      },
+      "notice-title": {
+        "eng": "Italy – Public-service buses – cv Gara n. 438 bis/TUA/2026 Fornitura di complessivi n. 2 autobus nuovi di fabbrica snodati lunghezza max 18,75 m con alimentazione elettrica da adibire a servizi pubblici di linea urbani suddivisi in n. 2 lotti uguali aggiudicabili separatamente (lotto 1)"
+      },
+      "buyer-identifier": ["00288240690"],
+      "internal-identifier-proc": "15022"
+    },
+    {
+      "notice-type": "can-standard",
+      "publication-number": "824656-2026",
+      "result-value-notice": "794360.79",
+      "winner-country": ["ITA"],
+      "result-lot-identifier": ["LOT-0001"],
+      "procedure-identifier": "53f0f63f-8c72-481f-a244-bfba64db01b5",
+      "winner-identifier": ["01346311218"],
+      "publication-date": "2026-11-27+01:00",
+      "BT-142-LotResult": ["selec-w"],
+      "received-submissions-type-code": ["t-esubm"],
+      "winner-decision-date": ["2026-10-30+02:00"],
+      "links": {
+        "html": {
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/824656-2026"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/824656-2026/xml"
+        }
+      },
+      "previous-notice-id-proc": ["648637-2026"],
+      "framework-agreement-lot": ["none"],
+      "winner-size": ["micro"],
+      "buyer-country": ["ITA"],
+      "received-submissions-type-val": ["7"],
+      "tender-value-cur": ["EUR"],
+      "tender-value": ["794360.79"],
+      "procedure-type": "open",
+      "classification-cpv": ["32322000", "32322000"],
+      "buyer-name": {
+        "ita": ["Comune di Lamezia Terme"]
+      },
+      "organisation-name-tenderer": {
+        "ita": ["CONUS SRL"]
+      },
+      "winner-name": {
+        "ita": ["CONUS SRL"]
+      },
+      "notice-title": {
+        "eng": "Italy – Multimedia equipment – PATTO TERRITORIALE LAMETINO DIGITAL LAND - \"PROGETTO SMART ARENA\""
+      },
+      "result-value-cur-notice": "EUR",
+      "buyer-identifier": ["00301390795"],
+      "internal-identifier-proc": "1d8a0cad-2159-40b1-a5bb-85a23822829a@2188-G-74"
+    },
+    {
+      "notice-type": "can-standard",
+      "publication-number": "825143-2026",
+      "result-value-notice": "485500.00",
+      "winner-country": ["ITA", "ITA", "ITA", "ITA", "ITA", "SMR"],
+      "result-lot-identifier": [
+        "LOT-0001",
+        "LOT-0002",
+        "LOT-0003",
+        "LOT-0004",
+        "LOT-0005",
+        "LOT-0006",
+        "LOT-0007",
+        "LOT-0008",
+        "LOT-0009",
+        "LOT-0010",
+        "LOT-0011",
+        "LOT-0012"
+      ],
+      "procedure-identifier": "19ba159c-5558-4235-a129-eb64e3bd92bc",
+      "winner-identifier": [
+        "01671790887",
+        "04207670375",
+        "04303410726",
+        "03524520875",
+        "02790240101",
+        "SM29433"
+      ],
+      "publication-date": "2026-11-27+01:00",
+      "BT-142-LotResult": [
+        "clos-nw",
+        "clos-nw",
+        "clos-nw",
+        "selec-w",
+        "selec-w",
+        "selec-w",
+        "clos-nw",
+        "selec-w",
+        "selec-w",
+        "selec-w",
+        "selec-w",
+        "clos-nw"
+      ],
+      "received-submissions-type-code": [
+        "tenders",
+        "tenders",
+        "tenders",
+        "tenders",
+        "tenders",
+        "tenders",
+        "tenders",
+        "tenders",
+        "tenders",
+        "tenders",
+        "tenders",
+        "tenders"
+      ],
+      "winner-decision-date": [
+        "2026-10-29+01:00",
+        "2026-10-29+01:00",
+        "2026-10-29+01:00",
+        "2026-10-29+01:00",
+        "2026-10-29+01:00",
+        "2026-10-29+01:00"
+      ],
+      "links": {
+        "html": {
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/825143-2026"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/825143-2026/xml"
+        }
+      },
+      "framework-agreement-lot": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "winner-size": ["sme", "sme", "sme", "sme", "sme", "sme"],
+      "buyer-country": ["ITA"],
+      "received-submissions-type-val": ["0", "0", "0", "3", "5", "9", "0", "3", "8", "4", "7", "0"],
+      "tender-value-cur": ["EUR"],
+      "tender-value": [
+        "106800.00",
+        "285000.00",
+        "40500.00",
+        "3400.00",
+        "1920.00",
+        "12000.00",
+        "35880.00"
+      ],
+      "procedure-type": "open",
+      "classification-cpv": [
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000",
+        "33190000"
+      ],
+      "buyer-name": {
+        "ita": ["ASP DI TRAPANI - U.O.C. PROVVEDITORATO"]
+      },
+      "organisation-name-tenderer": {
+        "ita": [
+          "Med Trade srl",
+          "BLUE TECNICA SRL",
+          "3.M.C. S.P.A.",
+          "BERTOROTTA SRL",
+          "BENEFIS S.R.L.",
+          "Pizzocri S.r.l."
+        ]
+      },
+      "winner-name": {
+        "ita": [
+          "Med Trade srl",
+          "BLUE TECNICA SRL",
+          "3.M.C. S.P.A.",
+          "BERTOROTTA SRL",
+          "BERTOROTTA SRL",
+          "BENEFIS S.R.L.",
+          "BERTOROTTA SRL",
+          "BERTOROTTA SRL",
+          "Pizzocri S.r.l."
+        ]
+      },
+      "notice-title": {
+        "eng": "Italy – Miscellaneous medical devices and products – PROCEDURA APERTA TELEMATICA PER LA FORNITURA BIENNALE, IN SOMMINISTRAZIONE, DI ABBIGLIAMENTO PROTETTIVO MONOUSO E DISPOSITIVI DI PROTEZIONE INDIVIDUALE, DA DESTINARE AGLI OPERATORI SANITARI DELL'AZIENDA SANITARIA PROVINCIALE DI TRAPANI."
+      },
+      "result-value-cur-notice": "EUR",
+      "buyer-identifier": ["02363280815"]
+    },
+    {
+      "notice-type": "can-standard",
+      "publication-number": "825719-2026",
+      "winner-country": ["DEU"],
+      "result-lot-identifier": ["LOT-0001"],
+      "procedure-identifier": "6d718637-7653-477e-99fd-324a191f3dc7",
+      "winner-identifier": ["HRB 1314 OD"],
+      "publication-date": "2026-11-27+01:00",
+      "BT-142-LotResult": ["selec-w"],
+      "received-submissions-type-code": ["tenders", "t-esubm"],
+      "winner-decision-date": ["2026-11-10+01:00"],
+      "links": {
+        "html": {
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/825719-2026"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/825719-2026/xml"
+        }
+      },
+      "framework-agreement-lot": ["none"],
+      "winner-size": ["large"],
+      "buyer-country": ["DEU"],
+      "received-submissions-type-val": ["1", "1"],
+      "tender-value-cur": ["EUR"],
+      "tender-value": ["-1"],
+      "procedure-type": "open",
+      "classification-cpv": ["34144000", "34144000"],
+      "buyer-name": {
+        "deu": ["Landeshauptstadt Kiel - Der Oberbürgermeister"]
+      },
+      "organisation-name-tenderer": {
+        "deu": ["Hako GmbH, Niederlassung Rhein-Ruhr"]
+      },
+      "winner-name": {
+        "deu": ["Hako GmbH, Niederlassung Rhein-Ruhr"]
+      },
+      "notice-title": {
+        "eng": "Germany – Special-purpose motor vehicles – Beschaffung 6 Schmalspur-Geräteträger mit Kehr-Saugaufbau"
+      },
+      "result-value-cur-notice": "EUR",
+      "buyer-identifier": ["DE 134858950"],
+      "internal-identifier-proc": "71.4.904.26"
+    },
+    {
+      "notice-type": "can-standard",
+      "publication-number": "826578-2026",
+      "winner-country": ["FRA", "FRA", "FRA"],
+      "result-lot-identifier": ["LOT-0001", "LOT-0002", "LOT-0003"],
+      "procedure-identifier": "7afe97ca-cc37-4d5a-aa80-ae70e87b059c",
+      "winner-identifier": ["38505261800050", "99882350431782", "32992501008262"],
+      "result-framework-maximum-value-notice": "752000",
+      "publication-date": "2026-11-27+01:00",
+      "BT-142-LotResult": ["selec-w", "selec-w", "selec-w"],
+      "received-submissions-type-code": ["t-esubm", "t-esubm", "t-esubm"],
+      "winner-decision-date": ["2026-09-24+02:00", "2026-09-24+02:00", "2026-09-24+02:00"],
+      "links": {
+        "html": {
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/826578-2026"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/826578-2026/xml"
+        }
+      },
+      "previous-notice-id-proc": ["65ba03b7-1eff-4ec5-9450-a7fc1383cd6b-02"],
+      "framework-agreement-lot": ["fa-wo-rc", "fa-wo-rc", "fa-wo-rc"],
+      "winner-size": ["large", "large", "large"],
+      "buyer-country": ["FRA"],
+      "received-submissions-type-val": ["8", "8", "7"],
+      "tender-value-cur": ["EUR"],
+      "tender-value": ["0", "0", "0", "0", "0", "0", "0", "0", "0"],
+      "procedure-type": "open",
+      "classification-cpv": ["79620000", "79620000", "79620000", "79620000"],
+      "buyer-name": {
+        "fra": ["CCI FINISTERE"]
+      },
+      "framework-value-notice": "752000",
+      "organisation-name-tenderer": {
+        "fra": ["SAMSIC RH", "ADECCO FRANCE", "SYNERGIE POLE PUBLIC"]
+      },
+      "winner-name": {
+        "fra": [
+          "SYNERGIE POLE PUBLIC",
+          "SAMSIC RH",
+          "ADECCO FRANCE",
+          "SYNERGIE POLE PUBLIC",
+          "SAMSIC RH",
+          "ADECCO FRANCE",
+          "SYNERGIE POLE PUBLIC",
+          "SAMSIC RH",
+          "ADECCO FRANCE"
+        ]
+      },
+      "notice-title": {
+        "eng": "France – Supply services of personnel including temporary staff – MISE A DISPOSITION DE PERSONNELS INTERIMAIRES"
+      },
+      "buyer-identifier": ["13002293200011"],
+      "internal-identifier-proc": "2025-0041",
+      "BT-709-LotResult": ["752000", "752000", "752000"]
+    },
+    {
+      "notice-type": "can-standard",
+      "publication-number": "826665-2026",
+      "winner-country": ["ITA", "ITA", "ITA"],
+      "result-lot-identifier": ["LOT-0001", "LOT-0002", "LOT-0003", "LOT-0004"],
+      "procedure-identifier": "cbf1e89a-897e-41d9-b202-19ea801f1f61",
+      "winner-identifier": ["09435590154", "10994940152", "11159150157"],
+      "result-framework-maximum-value-notice": "65226531.25",
+      "publication-date": "2026-11-27+01:00",
+      "BT-142-LotResult": ["selec-w", "selec-w", "selec-w", "selec-w"],
+      "received-submissions-type-code": [
+        "tenders",
+        "t-esubm",
+        "t-sme",
+        "t-verif-inad",
+        "t-verif-inad-low",
+        "t-oth-eea",
+        "t-no-eea",
+        "tenders",
+        "t-esubm",
+        "t-sme",
+        "t-verif-inad",
+        "t-verif-inad-low",
+        "t-oth-eea",
+        "t-no-eea",
+        "tenders",
+        "t-esubm",
+        "t-sme",
+        "t-verif-inad",
+        "t-verif-inad-low",
+        "t-oth-eea",
+        "t-no-eea",
+        "tenders",
+        "t-esubm",
+        "t-sme",
+        "t-verif-inad",
+        "t-verif-inad-low",
+        "t-oth-eea",
+        "t-no-eea"
+      ],
+      "winner-decision-date": [
+        "2026-10-15+02:00",
+        "2026-10-15+02:00",
+        "2026-10-15+02:00",
+        "2026-10-15+02:00"
+      ],
+      "links": {
+        "html": {
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/826665-2026"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/826665-2026/xml"
+        }
+      },
+      "framework-agreement-lot": ["fa-wo-rc", "fa-wo-rc", "fa-wo-rc", "fa-wo-rc"],
+      "winner-size": ["large", "large", "sme"],
+      "buyer-country": ["ITA"],
+      "received-submissions-type-val": [
+        "3",
+        "3",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "4",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "3",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "3",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "tender-value-cur": ["EUR"],
+      "tender-value": [
+        "7681485.00",
+        "10753136.27",
+        "4185770.16",
+        "4210162.00",
+        "3692440.00",
+        "5057520.00",
+        "4622528.25",
+        "4102315.68",
+        "2478700.00"
+      ],
+      "procedure-type": "open",
+      "classification-cpv": ["33168000", "33168000", "33168000", "33168000", "33168000"],
+      "buyer-name": {
+        "ita": ["ESTAR - Ente di Supporto Tecnico Amministrativo Regionale"]
+      },
+      "framework-value-notice": "65226531.25",
+      "organisation-name-tenderer": {
+        "ita": [
+          "FUJIFILM HEALTHCARE ITALIA S.P.A.",
+          "OLYMPUS ITALIA S.R.L.",
+          "PENTAX Italia S.r.l.con Unico Socio"
+        ]
+      },
+      "winner-name": {
+        "ita": [
+          "OLYMPUS ITALIA S.R.L.",
+          "PENTAX Italia S.r.l.con Unico Socio",
+          "OLYMPUS ITALIA S.R.L.",
+          "PENTAX Italia S.r.l.con Unico Socio",
+          "FUJIFILM HEALTHCARE ITALIA S.P.A.",
+          "PENTAX Italia S.r.l.con Unico Socio",
+          "FUJIFILM HEALTHCARE ITALIA S.P.A.",
+          "OLYMPUS ITALIA S.R.L.",
+          "PENTAX Italia S.r.l.con Unico Socio"
+        ]
+      },
+      "notice-title": {
+        "eng": "Italy – Endoscopy, endosurgery devices – STRUMENTAZIONE FLESSIBILE PER ENDOSCOPIA"
+      },
+      "buyer-identifier": ["06485540485"],
+      "BT-709-LotResult": ["25355743.75", "16421875.00", "13833612.50", "9615300.00"]
+    }
+  ],
+  "iterationNextToken": null,
+  "timedOut": false
+}

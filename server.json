@@ -1,17 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Mr-Wolf-Dev/eu-tenders-mcp-server",
-  "title": "EU Public Tenders & Grants Monitor (TED Europa + MCP Server)",
-  "description": "HTTP-only Apify Actor & Standby MCP Server that extracts, normalizes, and filters European public te",
+  "title": "EU TED Tenders Scraper & Alerts — Public Procurement + MCP",
+  "description": "EU public tenders and contract awards from TED Europa with CPV, budget and deadline filters",
   "repository": {
     "url": "https://github.com/Mr-Wolf-Dev/eu-tenders-mcp-server",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mr-wolf-1--eu-tenders-mcp-server.apify.actor/mcp"
+      "url": "https://mr-wolf-1--eu-tenders-mcp-server.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Required: 'Bearer <your Apify API token>' (Apify Standby rejects requests without it). Create one at https://console.apify.com/settings/integrations. Runs and Pay-Per-Event charges use your Apify account.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }

@@ -45,7 +45,7 @@ describe('parseActorInput', () => {
 
     expect(parsed).toEqual({
       countries: ['IT', 'DE', 'FR'],
-      cpvCodes: ['72000000', '4531'],
+      cpvCodes: ['72000000', '45310000'],
       minBudget: 10000,
       maxBudget: 500000,
       publishedFrom: '2026-01-01',

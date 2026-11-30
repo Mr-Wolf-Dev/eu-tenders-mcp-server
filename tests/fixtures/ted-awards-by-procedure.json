@@ -1,0 +1,110 @@
+{
+  "notices": [
+    {
+      "notice-identifier": "cbf1e89a-897e-41d9-b202-19ea801f1f61",
+      "notice-type": "cn-standard",
+      "publication-number": "325274-2025",
+      "procedure-identifier": "cbf1e89a-897e-41d9-b202-19ea801f1f61",
+      "buyer-identifier": ["06485540485"]
+    },
+    {
+      "notice-identifier": "cbf1e89a-897e-41d9-b202-19ea801f1f61",
+      "notice-type": "cn-standard",
+      "publication-number": "381412-2025",
+      "procedure-identifier": "cbf1e89a-897e-41d9-b202-19ea801f1f61",
+      "buyer-identifier": ["06485540485"]
+    },
+    {
+      "notice-identifier": "4d1970d8-8653-4ca0-a8ab-92eec545c59e",
+      "notice-type": "cn-standard",
+      "publication-number": "323678-2026",
+      "procedure-identifier": "7afe97ca-cc37-4d5a-aa80-ae70e87b059c",
+      "buyer-identifier": ["13002293200011"]
+    },
+    {
+      "notice-identifier": "65ba03b7-1eff-4ec5-9450-a7fc1383cd6b",
+      "notice-type": "cn-standard",
+      "publication-number": "432213-2026",
+      "procedure-identifier": "7afe97ca-cc37-4d5a-aa80-ae70e87b059c",
+      "buyer-identifier": ["13002293200011"]
+    },
+    {
+      "notice-identifier": "a83891d6-8f6e-4e7b-a23a-d1efc4dc784e",
+      "notice-type": "cn-standard",
+      "publication-number": "456556-2026",
+      "procedure-identifier": "726ab5fd-20a4-4d05-9ec5-efe952efe548",
+      "buyer-identifier": ["0216173309_5672"]
+    },
+    {
+      "notice-identifier": "658c3639-6675-4db7-8e06-8d246edabb14",
+      "notice-type": "cn-standard",
+      "publication-number": "507958-2026",
+      "procedure-identifier": "6d718637-7653-477e-99fd-324a191f3dc7",
+      "buyer-identifier": ["DE 134858950"]
+    },
+    {
+      "notice-identifier": "213b652a-8a53-49c7-b737-23b03ab7de7c",
+      "notice-type": "cn-standard",
+      "publication-number": "633580-2026",
+      "procedure-identifier": "f1244778-c4db-4536-ac61-1c0fb39c35f5",
+      "buyer-identifier": ["2021003153"]
+    },
+    {
+      "notice-identifier": "c33bd6f6-d117-4e02-84eb-440e6cee16b7",
+      "notice-type": "can-standard",
+      "publication-number": "818421-2026",
+      "procedure-identifier": "726ab5fd-20a4-4d05-9ec5-efe952efe548",
+      "buyer-identifier": ["0216173309_5672"]
+    },
+    {
+      "notice-identifier": "47d66109-cf42-4d09-8f33-ea8dda13a973",
+      "notice-type": "can-standard",
+      "publication-number": "822313-2026",
+      "procedure-identifier": "f1244778-c4db-4536-ac61-1c0fb39c35f5",
+      "buyer-identifier": ["2021003153"]
+    },
+    {
+      "notice-identifier": "c8ac9204-c838-48bf-876d-f39fe9865436",
+      "notice-type": "can-standard",
+      "publication-number": "823233-2026",
+      "procedure-identifier": "6717c50c-0216-4226-9180-a86f30993c63",
+      "buyer-identifier": ["00288240690"]
+    },
+    {
+      "notice-identifier": "53f0f63f-8c72-481f-a244-bfba64db01b5",
+      "notice-type": "can-standard",
+      "publication-number": "824656-2026",
+      "procedure-identifier": "53f0f63f-8c72-481f-a244-bfba64db01b5",
+      "buyer-identifier": ["00301390795"]
+    },
+    {
+      "notice-identifier": "87e12e6f-6f3d-471c-9469-85cf58f313b0",
+      "notice-type": "can-standard",
+      "publication-number": "825143-2026",
+      "procedure-identifier": "19ba159c-5558-4235-a129-eb64e3bd92bc",
+      "buyer-identifier": ["02363280815"]
+    },
+    {
+      "notice-identifier": "ac921b91-bc17-47c5-9017-39103010217b",
+      "notice-type": "can-standard",
+      "publication-number": "825719-2026",
+      "procedure-identifier": "6d718637-7653-477e-99fd-324a191f3dc7",
+      "buyer-identifier": ["DE 134858950"]
+    },
+    {
+      "notice-identifier": "54a4e4dd-f8cf-41cb-ab81-3efc33caec16",
+      "notice-type": "can-standard",
+      "publication-number": "826578-2026",
+      "procedure-identifier": "7afe97ca-cc37-4d5a-aa80-ae70e87b059c",
+      "buyer-identifier": ["13002293200011"]
+    },
+    {
+      "notice-identifier": "cbf1e89a-897e-41d9-b202-19ea801f1f61",
+      "notice-type": "can-standard",
+      "publication-number": "826665-2026",
+      "procedure-identifier": "cbf1e89a-897e-41d9-b202-19ea801f1f61",
+      "buyer-identifier": ["06485540485"]
+    }
+  ],
+  "totalNoticeCount": 15
+}

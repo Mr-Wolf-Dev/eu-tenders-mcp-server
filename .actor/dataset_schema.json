@@ -33,7 +33,7 @@
       },
       "currency": {
         "type": ["string", "null"],
-        "description": "ISO 4217 currency code (e.g. EUR), or null if omitted."
+        "description": "ISO 4217 currency code (e.g. EUR, RON, SEK), or null if omitted. Never converted."
       },
       "publicationDate": {
         "type": "string",
@@ -46,21 +46,213 @@
       "documentUrl": {
         "type": "string",
         "description": "Canonical URL to the tender notice or documents."
+      },
+      "noticeId": {
+        "type": "string",
+        "description": "Award notices: TED publication number of the contract award notice."
+      },
+      "noticeType": {
+        "type": "string",
+        "description": "Award notices: can-standard, can-social or can-desg."
+      },
+      "noticeUrl": {
+        "type": "string",
+        "description": "Award notices: notice page on ted.europa.eu."
+      },
+      "xmlUrl": {
+        "type": "string",
+        "description": "Award notices: eForms XML of the notice."
+      },
+      "buyerCountry": {
+        "type": "string",
+        "description": "Award notices: buyer country, ISO 3166-1 alpha-2."
+      },
+      "buyerNationalIds": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Award notices: buyer national identifiers."
+      },
+      "awardDecisionDate": {
+        "type": ["string", "null"],
+        "description": "Award notices: earliest winner decision date (YYYY-MM-DD)."
+      },
+      "procedureType": {
+        "type": ["string", "null"],
+        "description": "Award notices: procedure type (open, restricted, neg-wo-call...)."
+      },
+      "procedureId": {
+        "type": ["string", "null"],
+        "description": "Award notices: procedure identifier (BT-04)."
+      },
+      "internalReference": {
+        "type": ["string", "null"],
+        "description": "Award notices: buyer internal reference of the procedure (BT-22)."
+      },
+      "previousNoticeRefs": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Award notices: references to previous notices as published (OPP-090)."
+      },
+      "isFrameworkAgreement": {
+        "type": "boolean",
+        "description": "Award notices: at least one lot is a framework agreement."
+      },
+      "totalValue": {
+        "type": ["number", "null"],
+        "description": "Award notices: total awarded value (notice total, otherwise sum of the winning tenders). Null when not published."
+      },
+      "frameworkMaximum": {
+        "type": ["number", "null"],
+        "description": "Award notices: maximum value of the framework agreement(s)."
+      },
+      "valueWithheld": {
+        "type": "boolean",
+        "description": "Award notices: the buyer published a placeholder (-1, 0, 0.01, 1) instead of the value."
+      },
+      "awardedLotCount": {
+        "type": "integer",
+        "description": "Award notices: number of lots with a winner."
+      },
+      "lots": {
+        "type": "array",
+        "description": "Award notices: one entry per lot result.",
+        "items": {
+          "type": "object",
+          "properties": {
+            "lotId": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string",
+              "enum": ["awarded", "no-award", "open", "unknown"]
+            },
+            "receivedSubmissions": {
+              "type": ["number", "null"]
+            },
+            "value": {
+              "type": ["number", "null"],
+              "description": "Sum of the winning tenders of the lot."
+            },
+            "valueWithheld": {
+              "type": "boolean"
+            },
+            "frameworkMaximum": {
+              "type": ["number", "null"]
+            },
+            "currency": {
+              "type": ["string", "null"]
+            },
+            "winners": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": ["string", "null"]
+                  },
+                  "country": {
+                    "type": ["string", "null"],
+                    "description": "ISO-2 for the 31 supported countries, otherwise TED's ISO-3 code."
+                  },
+                  "nationalId": {
+                    "type": ["string", "null"],
+                    "description": "National company ID (VAT, registry or KvK number) as published by the buyer."
+                  },
+                  "size": {
+                    "type": ["string", "null"],
+                    "description": "micro, small, medium, sme or large."
+                  },
+                  "tenderValue": {
+                    "type": ["number", "null"],
+                    "description": "Amount of this winner's tender, null when withheld."
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "winnersFlat": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": ["string", "null"]
+            },
+            "country": {
+              "type": ["string", "null"],
+              "description": "ISO-2 for the 31 supported countries, otherwise TED's ISO-3 code."
+            },
+            "nationalId": {
+              "type": ["string", "null"],
+              "description": "National company ID (VAT, registry or KvK number) as published by the buyer."
+            },
+            "size": {
+              "type": ["string", "null"],
+              "description": "micro, small, medium, sme or large."
+            }
+          }
+        },
+        "description": "Award notices: every winner of the notice, always present (no lot mapping)."
+      },
+      "contractNoticeId": {
+        "type": ["string", "null"],
+        "description": "Award notices: publication number of the original contract notice."
+      },
+      "contractNoticeUrl": {
+        "type": ["string", "null"],
+        "description": "Award notices: link to the original contract notice."
+      },
+      "contractNoticeMethod": {
+        "type": ["string", "null"],
+        "enum": ["procedure-id", "previous-notice", "internal-ref", null],
+        "description": "Award notices: how the contract notice was found."
+      },
+      "lotDetailSource": {
+        "type": "string",
+        "enum": ["xml", "search"],
+        "description": "Award notices: xml = per-lot winners from the notice XML; search = flat search fields."
+      },
+      "lotDetailError": {
+        "type": ["string", "null"],
+        "description": "Award notices: why the XML lot detail is missing (record not charged)."
       }
     },
-    "required": [
-      "tenderId",
-      "title",
-      "buyerName",
-      "country",
-      "cpvCodes",
-      "publicationDate",
-      "documentUrl"
+    "anyOf": [
+      {
+        "required": [
+          "tenderId",
+          "title",
+          "buyerName",
+          "country",
+          "cpvCodes",
+          "publicationDate",
+          "documentUrl"
+        ]
+      },
+      {
+        "required": [
+          "noticeId",
+          "noticeType",
+          "buyerName",
+          "buyerCountry",
+          "publicationDate",
+          "lots",
+          "winnersFlat",
+          "noticeUrl"
+        ]
+      }
     ]
   },
   "views": {
     "overview": {
       "title": "Tenders Overview",
+      "description": "One row per TED notice: ID, title, buyer, country, CPV codes, estimated value and currency, submission deadline and link to the notice.",
       "transformation": {
         "fields": [
           "tenderId",
@@ -77,15 +269,120 @@
       "display": {
         "component": "table",
         "properties": {
-          "tenderId": { "label": "Tender ID", "format": "text" },
-          "title": { "label": "Title", "format": "text" },
-          "buyerName": { "label": "Buyer", "format": "text" },
-          "country": { "label": "Country", "format": "text" },
-          "cpvCodes": { "label": "CPV Codes", "format": "array" },
-          "estimatedValue": { "label": "Est. Value", "format": "number" },
-          "currency": { "label": "Currency", "format": "text" },
-          "submissionDeadline": { "label": "Deadline", "format": "date" },
-          "documentUrl": { "label": "URL", "format": "link" }
+          "tenderId": {
+            "label": "Tender ID",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "buyerName": {
+            "label": "Buyer",
+            "format": "text"
+          },
+          "country": {
+            "label": "Country",
+            "format": "text"
+          },
+          "cpvCodes": {
+            "label": "CPV Codes",
+            "format": "array"
+          },
+          "estimatedValue": {
+            "label": "Est. Value",
+            "format": "number"
+          },
+          "currency": {
+            "label": "Currency",
+            "format": "text"
+          },
+          "submissionDeadline": {
+            "label": "Deadline",
+            "format": "date"
+          },
+          "documentUrl": {
+            "label": "URL",
+            "format": "link"
+          }
+        }
+      }
+    },
+    "awards": {
+      "title": "Awards Overview",
+      "description": "Award notices (noticeKind: award): one row per notice with winners, number of offers, awarded value and the link to the original contract notice.",
+      "transformation": {
+        "fields": [
+          "noticeId",
+          "publicationDate",
+          "buyerName",
+          "buyerCountry",
+          "winnersFlat",
+          "awardedLotCount",
+          "totalValue",
+          "frameworkMaximum",
+          "currency",
+          "valueWithheld",
+          "contractNoticeId",
+          "contractNoticeMethod",
+          "noticeUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "noticeId": {
+            "label": "Notice ID",
+            "format": "text"
+          },
+          "publicationDate": {
+            "label": "Published",
+            "format": "date"
+          },
+          "buyerName": {
+            "label": "Buyer",
+            "format": "text"
+          },
+          "buyerCountry": {
+            "label": "Country",
+            "format": "text"
+          },
+          "winnersFlat": {
+            "label": "Winners",
+            "format": "array"
+          },
+          "awardedLotCount": {
+            "label": "Awarded lots",
+            "format": "number"
+          },
+          "totalValue": {
+            "label": "Awarded value",
+            "format": "number"
+          },
+          "frameworkMaximum": {
+            "label": "Framework max",
+            "format": "number"
+          },
+          "currency": {
+            "label": "Currency",
+            "format": "text"
+          },
+          "valueWithheld": {
+            "label": "Value withheld",
+            "format": "boolean"
+          },
+          "contractNoticeId": {
+            "label": "Contract notice",
+            "format": "text"
+          },
+          "contractNoticeMethod": {
+            "label": "Link method",
+            "format": "text"
+          },
+          "noticeUrl": {
+            "label": "URL",
+            "format": "link"
+          }
         }
       }
     }

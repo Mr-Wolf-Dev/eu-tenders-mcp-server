@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "eu-tenders-mcp-server",
-  "title": "EU Public Tenders & Grants Monitor (TED Europa + MCP Server)",
-  "description": "HTTP-only Apify Actor & Standby MCP Server that extracts, normalizes, and filters European public tenders and grants (TED Europa).",
+  "title": "EU TED Tenders Scraper & Alerts — Public Procurement + MCP",
+  "description": "Scrape and monitor EU public procurement tenders from TED Europa by country, CPV code, budget and deadline, with lot-level values. Daily alerts via n8n/Make, plus a Standby MCP Server for AI agents.",
   "version": "0.1",
   "usesStandbyMode": true,
   "input": "./input_schema.json",

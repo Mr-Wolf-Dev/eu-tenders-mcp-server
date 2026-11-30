@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { normalizeCpvCode } from './cpv.js';
 
 const ISO2_TO_ISO3: Record<string, string> = {
   AT: 'AUT',
@@ -94,7 +95,8 @@ const CountryCodeSchema = z
 const CpvCodeSchema = z
   .string()
   .trim()
-  .regex(/^\d{2,8}$/, 'CPV code must be 2 to 8 digits');
+  .regex(/^\d{2,8}$/, 'CPV code must be 2 to 8 digits')
+  .transform(normalizeCpvCode);
 
 const IsoDateSchema = z
   .string()
